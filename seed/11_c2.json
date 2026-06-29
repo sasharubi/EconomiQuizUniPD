@@ -1,0 +1,307 @@
+[
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Dati consuntivi mese. Fabbricazione: 640 h MOD timbrate, costi totali di centro 60.000, ore lavorate A=420 B=180. Assemblaggio: 960 h timbrate, costi 45.000, ore lavorate A=600 B=300. Materia prima: A=10.000, B=20.000. Quale affermazione è falsa?",
+"options": {
+"A": "Nel mese appena trascorso l'azienda ha sostenuto costi diretti per 30.000 euro.",
+"B": "Il costo pieno totale del prodotto A per il mese appena trascorso vale 82.000 euro.",
+"C": "Il costo pieno totale del prodotto A per il mese appena trascorso vale 77.500 euro.",
+"D": "Nel mese appena trascorso l'azienda ha sostenuto costi indiretti per 105.000 euro."
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Dati consuntivi mese. Fabbricazione: 960 h MOD timbrate, costi totali di centro 135.000, ore lavorate A=600 B=300. Assemblaggio: 640 h timbrate, costi 60.000, ore lavorate A=420 B=180. Quale affermazione è falsa?",
+"options": {
+"A": "Nel mese appena trascorso l'azienda ha sostenuto costi indiretti per 195.000 euro.",
+"B": "Il costo pieno totale del prodotto B per il mese appena trascorso vale 59.062,5 euro.",
+"C": "Il costo pieno totale del prodotto B per il mese appena trascorso vale 63.000 euro."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Dati consuntivi mese. Fabbricazione: 640 h MOD timbrate, costi totali di centro 90.000, ore lavorate A=420 B=180. Assemblaggio: 960 h timbrate, costi 45.000, ore lavorate A=600 B=300. Materia prima: A=10.000, B=20.000. Quale affermazione è falsa?",
+"options": {
+"A": "Il costo pieno totale del prodotto B per il mese appena trascorso vale 62.000 euro.",
+"B": "Il costo pieno totale del prodotto B per il mese appena trascorso vale 59.375 euro.",
+"C": "Nel mese appena trascorso l'azienda ha sostenuto costi totali per 165.000 euro."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Dati consuntivi mese. Fabbricazione: 960 h MOD timbrate (costo orario 25 euro/h), costi totali di centro 90.000, ore lavorate A=600 B=300. Assemblaggio: 640 h timbrate, costi 30.000, ore lavorate A=420 B=180. Quale affermazione è falsa?",
+"options": {
+"A": "Nel mese appena trascorso l'azienda ha sostenuto costi di manodopera diretta per 40.000 euro.",
+"B": "Il costo pieno totale del prodotto A per il mese appena trascorso vale 81.000 euro.",
+"C": "Il costo pieno totale del prodotto A per il mese appena trascorso vale 75.937,5 euro."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (definizione di centro di costo)",
+"options": {
+"A": "Un centro di costo è un oggetto di costo intermedio.",
+"B": "Un centro di costo è un oggetto di costo finale.",
+"C": "Un centro di costo identifica delle attività.",
+"D": "Un centro di costo dovrebbe essere omogeneo in termini di attività svolte e risorse utilizzate per svolgerle."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (piano dei centri di costo)",
+"options": {
+"A": "Il piano dei centri di costo elenca i centri di costo in cui è suddivisa l'azienda.",
+"B": "Il piano dei centri di costo classifica i centri di costo in cui è suddivisa l'azienda.",
+"C": "Il piano dei centri di costo indica l'unità di misura del servizio erogato da ciascun centro.",
+"D": "L'unità di misura del servizio erogato da ciascun centro è sempre oggettiva."
+},
+"correct": "D"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (centro di costo e unità organizzativa)",
+"options": {
+"A": "Un centro di costo può non corrispondere ad alcuna unità organizzativa.",
+"B": "Un centro di costo corrisponde sempre a un'unità organizzativa.",
+"C": "Un centro di costo può corrispondere a una parte di un'unità organizzativa."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? I centri di costo comuni:",
+"options": {
+"A": "sono quelli su cui vengono ribaltati i costi di tutti gli altri centri di costo dell'azienda.",
+"B": "svolgono attività a favore di tutti gli altri centri di costo dell'azienda.",
+"C": "svolgono attività a favore dei soli centri produttivi dell'azienda.",
+"D": "svolgono attività a favore dei soli centri ausiliari dell'azienda."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? I centri di costo ausiliari:",
+"options": {
+"A": "sono quelli su cui vengono ribaltati tutti i costi dei centri comuni dell'azienda.",
+"B": "danno un servizio a favore di tutti i centri finali dell'azienda.",
+"C": "danno un servizio a favore di altri centri ausiliari dell'azienda.",
+"D": "danno un servizio a favore di centri finali ed, eventualmente, altri centri ausiliari."
+},
+"correct": "D"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale fra i seguenti centri di costo è un centro ausiliario?",
+"options": {
+"A": "reparto assemblaggio",
+"B": "ufficio gestione del personale",
+"C": "manutenzione"
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale fra i seguenti centri di costo è un centro comune?",
+"options": {
+"A": "amministrazione",
+"B": "centrale di erogazione dell'energia forza motrice",
+"C": "manutenzione"
+},
+"correct": "A"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale fra i seguenti centri di costo è un centro finale?",
+"options": {
+"A": "logistica in entrata (o degli approvvigionamenti)",
+"B": "logistica manifatturiera",
+"C": "logistica in uscita (o distributiva)"
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Quale fra i seguenti centri di costo non è un centro comune?",
+"options": {
+"A": "ufficio controllo di gestione",
+"B": "ufficio vendite",
+"C": "ufficio sistemi informativi",
+"D": "ufficio finanza"
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Costo totale del centro amministrazione 90.000 euro; impiegati: amministrazione 10, manutenzione 10, assemblaggio 50, fabbricazione 30. Usando il numero di dipendenti come base di ripartizione, quanto viene ribaltato sul centro assemblaggio?",
+"options": {
+"A": "45.000 euro",
+"B": "50.000 euro",
+"C": "30.000 euro"
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Costo totale del centro gestione del personale 10.000; costo del personale: manutenzione 4.300, fabbricazione 16.700, assemblaggio 10.000. Usando il costo del personale come base di ripartizione, quanto viene ribaltato sul centro fabbricazione?",
+"options": {
+"A": "4.073",
+"B": "3.226",
+"C": "5.387"
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Costo totale del centro finanza 8.000; costi totali dei centri: manutenzione 5.100, fabbricazione 26.700, assemblaggio 13.200. Usando il costo totale di centro come base di ripartizione, quanto viene ribaltato sul centro assemblaggio?",
+"options": {
+"A": "2.347",
+"B": "1.992",
+"C": "4.747"
+},
+"correct": "A"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Costo totale del centro manutenzione 61.200; valore originario di macchinari e attrezzature: fabbricazione 2.500.000, assemblaggio 500.000, magazzino automatizzato prodotti finiti 7.000.000. Usando il valore originario come base di ripartizione, quanto viene imputato al centro fabbricazione?",
+"options": {
+"A": "15.207",
+"B": "15.300",
+"C": "3.060"
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Costo totale del centro acquisti 6.000; costo dei materiali: ausiliari di manutenzione 800, materie prime fabbricazione 10.000, componenti d'acquisto assemblaggio 3.200. Usando il costo dei materiali acquistati come base di ripartizione, quanto viene imputato al centro assemblaggio?",
+"options": {
+"A": "960",
+"B": "1.371",
+"C": "4.286"
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è falsa? (ribaltamento centri comuni, prima)",
+"options": {
+"A": "La chiusura dei centri comuni precede quella dei centri ausiliari.",
+"B": "I costi dei centri comuni vengono ribaltati solo sui centri ausiliari.",
+"C": "Il numero dei ribaltamenti dipende dal numero di centri comuni e ausiliari presenti in azienda."
+},
+"correct": "B"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è falsa? (centri di costo e unità organizzative)",
+"options": {
+"A": "La chiusura dei centri comuni precede quella dei centri ausiliari.",
+"B": "I costi dei centri comuni vengono ribaltati sui centri ausiliari e finali.",
+"C": "I centri di costo devono sempre corrispondere a unità organizzative o parti di esse."
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è falsa? Il ribaltamento dei costi di un centro ausiliario sui centri finali utenti:",
+"options": {
+"A": "dovrebbe rispettare il criterio del fattore di servizio.",
+"B": "dovrebbe utilizzare come base di ripartizione una misura oggettiva del servizio erogato dal centro ausiliario ai centri finali utenti.",
+"C": "dovrebbe avvenire in proporzione diretta al servizio che il centro ausiliario riceve da ciascun centro finale."
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è vera? (chiusura dei centri)",
+"options": {
+"A": "Dopo la chiusura dei centri comuni, la somma dei costi dei centri ausiliari e finali è pari al totale dei costi diretti del periodo.",
+"B": "Dopo la chiusura dei centri comuni e ausiliari, la somma dei costi dei centri finali è pari al totale dei costi diretti del periodo.",
+"C": "La chiusura dei centri ausiliari segue quella dei centri comuni."
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è falsa? (somma dei costi dei centri finali)",
+"options": {
+"A": "Dopo la chiusura dei centri comuni e ausiliari, la somma dei costi dei centri finali è pari al totale dei costi diretti del periodo.",
+"B": "La chiusura dei centri comuni precede quella dei centri ausiliari.",
+"C": "Dopo la chiusura dei centri comuni e ausiliari, la somma dei costi dei centri finali è pari al totale dei costi indiretti del periodo."
+},
+"correct": "A"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è sicuramente vera? (ribaltamento e centri finali)",
+"options": {
+"A": "I centri di costo ausiliari danno un servizio a favore di tutti i centri finali.",
+"B": "I centri di costo finali sono sempre e solo centri in cui si svolgono attività di produzione.",
+"C": "Il ribaltamento dei costi di un centro ausiliario sui centri finali utenti dovrebbe avvenire in proporzione diretta al servizio che ciascun centro finale utente riceve dal centro ausiliario."
+},
+"correct": "C"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo in un'azienda industriale, quale delle seguenti affermazioni è sicuramente vera?",
+"options": {
+"A": "I centri di costo finali includono i centri in cui si svolgono attività di trasformazione.",
+"B": "I centri di costo ausiliari danno un servizio solo a centri finali dell'azienda.",
+"C": "I centri di costo ausiliari sono quelli su cui vengono ribaltati per intero i costi dei centri comuni dell'azienda."
+},
+"correct": "A"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, che cosa si intende per criterio del fattore di servizio (detto anche principio funzionale)?",
+"options": {
+"A": "La classificazione dei centri di costo secondo una gerarchia che va dai centri comuni a quelli finali.",
+"B": "Il ribaltamento dei costi di un centro in funzione del servizio che quel centro ha oggettivamente ricevuto da altri centri.",
+"C": "La classificazione dei costi in relazione alla funzione per la quale sono sostenuti.",
+"D": "Il ribaltamento dei costi di un centro in proporzione diretta al servizio che quel centro ha oggettivamente erogato ad altri centri."
+},
+"correct": "D"
+},
+{
+"topic": "C2 - Metodo dei centri di costo",
+"type": "mcq",
+"question": "Con riferimento al metodo dei centri di costo, quale delle seguenti affermazioni è vera? (ribaltamenti e gerarchia)",
+"options": {
+"A": "Il numero dei ribaltamenti è sempre due.",
+"B": "La gerarchia dei centri di costo comprende sempre tre livelli.",
+"C": "Un centro di costo comune non eroga mai servizi ad altri centri comuni.",
+"D": "Centri di costo allo stesso livello gerarchico possono scambiarsi servizi vicendevolmente."
+},
+"correct": "D"
+}
+]

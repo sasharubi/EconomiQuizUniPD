@@ -1,0 +1,354 @@
+[
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni non esprime compiutamente il principio di economicità? Per operare nel tempo senza necessità di interventi di sostegno, un'azienda deve:",
+"options": {
+"A": "creare reddito netto positivo",
+"B": "avere ricavi superiori ai costi sostenuti per ottenerli",
+"C": "creare valore per i clienti",
+"D": "creare valore netto positivo"
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa?",
+"options": {
+"A": "Una funzione è un insieme di attività relativamente omogenee per tipo.",
+"B": "La funzione operations è una funzione di line.",
+"C": "La funzione finanza è una funzione di staff.",
+"D": "La funzione commerciale è una funzione di staff."
+},
+"correct": "D"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (controllo di gestione, R&S, commerciale)",
+"options": {
+"A": "La funzione controllo di gestione è una funzione di staff.",
+"B": "La funzione ricerca & sviluppo è una funzione di staff.",
+"C": "La funzione commerciale è una funzione di line.",
+"D": "Una funzione è un insieme di attività relativamente omogenee per tipo."
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (amministrazione, direzione, R&S)",
+"options": {
+"A": "La funzione amministrazione è una funzione di staff.",
+"B": "La funzione di direzione aziendale è una funzione di staff.",
+"C": "Una funzione è un insieme di attività relativamente omogenee per tipo.",
+"D": "La funzione ricerca & sviluppo è una funzione di line."
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale fra le seguenti (sotto)funzioni non è di line?",
+"options": {
+"A": "produzione",
+"B": "logistica",
+"C": "vendite",
+"D": "amministrazione"
+},
+"correct": "D"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale fra le seguenti (sotto)funzioni non è di staff?",
+"options": {
+"A": "finanza",
+"B": "sistemi informativi",
+"C": "marketing",
+"D": "controllo di gestione"
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "La capacità di un'azienda di raggiungere gli obiettivi prefissati è espressa dal concetto di:",
+"options": {
+"A": "efficienza",
+"B": "efficacia",
+"C": "nessuna delle due",
+"D": "entrambe"
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "La percentuale di consegne puntuali è un indicatore diretto di:",
+"options": {
+"A": "efficienza",
+"B": "flessibilità",
+"C": "efficacia",
+"D": "nessuna delle tre"
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "La percentuale di pezzi scartati è un indicatore inverso di:",
+"options": {
+"A": "efficienza soltanto",
+"B": "efficacia soltanto",
+"C": "nessuna delle due",
+"D": "entrambe"
+},
+"correct": "A"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Un'azienda è tanto più flessibile quanto minore è il tempo che l'azienda impiega per:",
+"options": {
+"A": "aumentare il volume di produzione",
+"B": "produrre un prodotto",
+"C": "lanciare un nuovo prodotto",
+"D": "passare dalla produzione di un prodotto a quella di un altro"
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Il rapporto fra risultati ottenuti e risorse utilizzate definisce:",
+"options": {
+"A": "l'efficacia di un'organizzazione",
+"B": "l'efficienza di un'organizzazione",
+"C": "la flessibilità di un'organizzazione"
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Il rapporto fra risultati ottenuti e risultati programmati definisce:",
+"options": {
+"A": "l'efficacia di un'organizzazione",
+"B": "l'efficienza di un'organizzazione",
+"C": "la flessibilità di un'organizzazione"
+},
+"correct": "A"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Se un'azienda nella trentaduesima settimana dell'anno realizza lo stesso output della settimana precedente usando meno input, si dice che l'azienda nella trentaduesima settimana è stata:",
+"options": {
+"A": "più efficace che nella settimana precedente",
+"B": "più efficiente che nella settimana precedente",
+"C": "più flessibile che nella settimana precedente",
+"D": "meno rigida che nella settimana precedente"
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale dei seguenti non è un concetto caratterizzante la definizione di organizzazione?",
+"options": {
+"A": "divisione del lavoro fra persone diverse",
+"B": "gerarchia",
+"C": "economicità",
+"D": "coordinamento del lavoro svolto da persone diverse"
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (funzioni line e staff)",
+"options": {
+"A": "Le funzioni di line comprendono le attività che creano valore per il cliente.",
+"B": "Le funzioni di staff comprendono le attività a supporto delle altre funzioni.",
+"C": "Le funzioni di staff offrono supporto solo alle funzioni di line."
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera?",
+"options": {
+"A": "Ogni funzione di staff offre supporto solo alle funzioni di line e alle altre funzioni di staff.",
+"B": "La funzione di direzione aziendale comprende le attività di definizione della strategia aziendale.",
+"C": "Funzioni diverse sono sempre svolte da persone diverse."
+},
+"correct": "B"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Il concetto di flessibilità esprime la capacità di un'azienda di:",
+"options": {
+"A": "raggiungere gli obiettivi prefissati.",
+"B": "massimizzare il risultato raggiunto con le risorse disponibili.",
+"C": "cambiare rapidamente l'output."
+},
+"correct": "C"
+},
+{
+"topic": "FC0 - Concetti introduttivi",
+"type": "mcq",
+"question": "Quale dei seguenti non è un indicatore diretto o inverso di efficienza?",
+"options": {
+"A": "La quantità di materia prima impiegata per realizzare un'unità di prodotto.",
+"B": "Il rapporto fra il reddito netto generato da un'azienda e il capitale investito in azienda dai proprietari.",
+"C": "Il rapporto fra i costi effettivamente sostenuti e i costi che si prevedeva di sostenere."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (nozione di materiale)",
+"options": {
+"A": "La nozione di materiale include quella di materia prima.",
+"B": "La nozione di materiale include quella di semilavorato.",
+"C": "Tutti i materiali che l'azienda acquista all'esterno sono materie prime.",
+"D": "Un componente d'acquisto del prodotto è una materia prima."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (fabbricazione e assemblaggio)",
+"options": {
+"A": "Le attività di fabbricazione alterano almeno una caratteristica fisica del materiale.",
+"B": "Le attività di assemblaggio uniscono due o più materiali separati.",
+"C": "Le attività di assemblaggio possono seguire o precedere le attività di fabbricazione.",
+"D": "Un sistema produttivo include sempre sia attività di fabbricazione che attività di assemblaggio."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (classificazione sistemi produttivi)",
+"options": {
+"A": "I sistemi produttivi sono classificati in base alla natura del loro output.",
+"B": "I sistemi produttivi per processo non fanno in nessun caso attività di assemblaggio.",
+"C": "I sistemi produttivi sono classificati in base all'omogeneità del loro output nel tempo.",
+"D": "I sistemi produttivi a lotti sono caratterizzati da una varietà di prodotti maggiore dei sistemi produttivi a flusso."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (varietà e volumi)",
+"options": {
+"A": "I sistemi produttivi a prodotto singolo sono caratterizzati da assenza di varietà di prodotti.",
+"B": "I sistemi produttivi a flusso sono caratterizzati da una varietà di prodotti inferiore ai sistemi produttivi a lotti.",
+"C": "La differenza fra sistemi produttivi per parti e per processo sta nella presenza o meno di attività di assemblaggio.",
+"D": "I volumi unitari di produzione sono maggiori nei sistemi produttivi a prodotto singolo che nei sistemi a lotti."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (layout adatti)",
+"options": {
+"A": "Un layout per prodotto è adatto a un sistema produttivo a prodotto singolo.",
+"B": "Un layout per processo è adatto a un sistema produttivo a flusso.",
+"C": "Un layout a celle è adatto a un sistema produttivo a lotti."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Adottare un lay-out per prodotto significa:",
+"options": {
+"A": "raggruppare le macchine nello stabilimento in base al tipo di lavorazione che permettono di effettuare.",
+"B": "disporre le macchine nella sequenza prevista dal ciclo di produzione del prodotto.",
+"C": "creare delle divisioni aziendali (business unit) responsabili, ciascuna, di una linea di prodotti diversa.",
+"D": "raggruppare le macchine in celle dedicate, ciascuna, a una famiglia di prodotti diversa."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Adottare un lay-out per processo significa:",
+"options": {
+"A": "raggruppare le macchine nello stabilimento in base al tipo di lavorazione che permettono di effettuare.",
+"B": "disporre le macchine nella sequenza prevista dal ciclo di produzione del prodotto.",
+"C": "creare delle divisioni aziendali (business unit) responsabili, ciascuna, di un processo primario.",
+"D": "raggruppare le macchine in celle dedicate, ciascuna, a una famiglia di prodotti diversa."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (tempo di attraversamento e layout)",
+"options": {
+"A": "Ceteris paribus, il tempo di attraversamento del sistema produttivo è maggiore in un layout per processo che in uno per prodotto.",
+"B": "Ceteris paribus, passare da un layout per processo a uno a celle permette di ridurre il tempo di attraversamento.",
+"C": "Una cella di produzione raggruppa tutte le macchine necessarie a produrre un insieme di prodotti simili dal punto di vista del ciclo di produzione.",
+"D": "Ceteris paribus, un layout per processo richiede più macchinari di uno per prodotto."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (layout adatti, seconda versione)",
+"options": {
+"A": "Un layout per prodotto è adatto a un sistema produttivo a prodotto singolo.",
+"B": "Un layout per processo è adatto a un sistema produttivo a flusso.",
+"C": "Un layout a celle è adatto a un sistema produttivo a prodotto singolo.",
+"D": "Un layout per prodotto è adatto a un sistema produttivo a flusso."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "La distinta base è:",
+"options": {
+"A": "la lista delle operazioni necessarie alla realizzazione di un prodotto.",
+"B": "un documento che mette in luce le caratteristiche distintive di base di un prodotto rispetto agli altri prodotti dell'azienda.",
+"C": "un documento che mette in luce le caratteristiche distintive di base di un prodotto rispetto ai prodotti della concorrenza.",
+"D": "un documento che elenca quali e quante materie prime e quali e quanti semilavorati sono utilizzati nella realizzazione di un'unità di un prodotto in condizioni operative standard."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Con riferimento a un generico materiale presente nella distinta base di un certo prodotto finito, quale delle seguenti affermazioni non è sempre vera?",
+"options": {
+"A": "Il coefficiente d'impiego indica la quantità di materiale necessaria a realizzare un'unità del materiale padre in condizioni operative standard.",
+"B": "Il coefficiente d'impiego indica la quantità di materiale necessaria a realizzare un'unità del prodotto finito in condizioni operative standard.",
+"C": "Il coefficiente d'impiego è minore o eguale all'impiego unitario standard.",
+"D": "L'impiego unitario standard indica la quantità di materiale necessaria a realizzare un'unità di prodotto finito in condizioni operative standard."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: il sistema produttivo",
+"type": "mcq",
+"question": "Il ciclo di produzione di un prodotto è:",
+"options": {
+"A": "l'elenco delle operazioni necessarie a realizzare il prodotto, senza un ordine preciso.",
+"B": "la sequenza delle operazioni necessarie a realizzare il prodotto.",
+"C": "la lista dei materiali necessari a realizzare il prodotto."
+},
+"correct": "B"
+}
+]

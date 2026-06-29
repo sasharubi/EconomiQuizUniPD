@@ -1,0 +1,407 @@
+[
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (intermediari commerciali)",
+"options": {
+"A": "Un fornitore di servizi logistici è un intermediario commerciale.",
+"B": "Un agente di vendita è un intermediario commerciale.",
+"C": "Un intermediario commerciale è un fornitore di servizi."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (canale diretto)",
+"options": {
+"A": "Un canale distributivo diretto non prevede l'uso di punti vendita.",
+"B": "Un canale distributivo diretto comporta meno costi fissi distributivi di un canale indiretto.",
+"C": "Un canale distributivo diretto permette di mantenere il controllo del rapporto con il cliente finale."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (intensità distributiva e internet)",
+"options": {
+"A": "La scelta dell'intensità distributiva non riguarda un'azienda che vende ai clienti finali solo on-line.",
+"B": "Per un'azienda che vende ai clienti finali anche on-line, internet è un canale distributivo.",
+"C": "Un canale distributivo diretto richiede una rete distributiva di proprietà dell'azienda."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Una distribuzione esclusiva è caratterizzata da:",
+"options": {
+"A": "un elevato indice di copertura dei punti vendita",
+"B": "un basso indice di penetrazione al punto vendita",
+"C": "un alto indice di penetrazione al punto vendita"
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Una distribuzione di massa o intensiva è caratterizzata da:",
+"options": {
+"A": "un basso indice di copertura dei punti vendita",
+"B": "un alto indice di penetrazione al punto vendita",
+"C": "un basso indice di penetrazione al punto vendita"
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Il canale di distribuzione produttore-grossista-dettagliante-consumatore è definito come:",
+"options": {
+"A": "canale indiretto lungo",
+"B": "canale indiretto breve",
+"C": "canale diretto"
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Il canale di distribuzione produttore-agente-consumatore è definito come:",
+"options": {
+"A": "canale indiretto lungo",
+"B": "canale indiretto breve",
+"C": "canale diretto"
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? Un canale indiretto di distribuzione dei prodotti:",
+"options": {
+"A": "è particolarmente utilizzato da aziende con molti potenziali clienti finali, dispersi e che acquistano piccole quantità.",
+"B": "è caratterizzato da un solo passaggio di proprietà.",
+"C": "è caratterizzato dal fatto che la forza vendita dell'azienda è sempre indiretta."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Un canale diretto di distribuzione dei prodotti:",
+"options": {
+"A": "è particolarmente utilizzato da aziende con pochi potenziali clienti finali, che acquistano grosse quantità.",
+"B": "è caratterizzato dal fatto che la forza vendita dell'azienda è sempre diretta.",
+"C": "è caratterizzato da un solo passaggio di proprietà."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (intensità e copertura distributiva)",
+"options": {
+"A": "L'intensità della distribuzione è minima nel caso di distribuzione selettiva.",
+"B": "Il controllo sulle scelte di comunicazione al punto vendita è massimo nel caso di distribuzione selettiva.",
+"C": "La copertura dei punti vendita è massima nel caso di distribuzione intensiva."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (prezzo base)",
+"options": {
+"A": "Il prezzo base di un prodotto dipende dalle condizioni di consegna concordate con il cliente.",
+"B": "Il prezzo di vendita coincide con il prezzo base.",
+"C": "Il prezzo base è indipendente dalla politica di sconti dell'azienda venditrice."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (determinazione del prezzo base)",
+"options": {
+"A": "Nella determinazione del prezzo base occorre considerare le caratteristiche dell'offerta.",
+"B": "Il prezzo di vendita può differire dal prezzo base in funzione della dilazione di pagamento richiesta dal cliente.",
+"C": "La determinazione del prezzo base mediante ricarico (mark-up) ha l'obiettivo di raggiungere rapidamente elevati volumi di vendita."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Nella determinazione del prezzo base:",
+"options": {
+"A": "fissare un prezzo in linea con i concorrenti risponde a obiettivi di vendita.",
+"B": "obiettivi di vendita e obiettivi di profitto possono essere in conflitto.",
+"C": "bisogna tener conto degli obiettivi della politica di prezzo."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (prezzo di scrematura, penetrazione, soglia)",
+"options": {
+"A": "Il prezzo di scrematura ha l'obiettivo di raggiungere rapidamente elevati volumi di vendita.",
+"B": "Il prezzo di penetrazione consiste nel lanciare un nuovo prodotto con un prezzo basso.",
+"C": "Il prezzo soglia è sempre eguale al costo variabile unitario."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (penetrazione, scrematura, mark-up)",
+"options": {
+"A": "Il prezzo di penetrazione ha l'obiettivo di raggiungere rapidamente elevati volumi di vendita.",
+"B": "Il prezzo di scrematura consiste nel lanciare un nuovo prodotto con un prezzo elevato, che viene progressivamente abbassato.",
+"C": "La determinazione del prezzo mediante ricarico (mark-up) non richiede di considerare fattori esterni all'azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? La determinazione del prezzo base mediante ricarico (mark-up):",
+"options": {
+"A": "è possibile in condizioni di concorrenza perfetta.",
+"B": "richiede di considerare solo i costi sostenuti dall'azienda.",
+"C": "è possibile in condizioni di concorrenza monopolistica."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (immagine e comunicazione)",
+"options": {
+"A": "L'immagine del prodotto è l'insieme dei giudizi e delle reazioni emotive che un potenziale acquirente associa al prodotto.",
+"B": "La comunicazione istituzionale mira a costruire l'immagine dell'azienda nel suo complesso.",
+"C": "Decidere i contenuti della comunicazione significa decidere solo la/le core selling proposition(s)."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (destinatari comunicazione pull/push)",
+"options": {
+"A": "I destinatari delle attività di comunicazione di prodotto dell'azienda sono i clienti finali nel caso di comunicazione di tipo pull.",
+"B": "I destinatari delle attività di comunicazione di prodotto dell'azienda sono i clienti finali nel caso di comunicazione di tipo push.",
+"C": "I destinatari delle attività di comunicazione di prodotto dell'azienda sono gli intermediari commerciali nel caso di comunicazione di tipo push."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "I destinatari delle attività di comunicazione di prodotto dell'azienda sono:",
+"options": {
+"A": "i clienti finali nel caso di comunicazione di tipo push.",
+"B": "i clienti finali nel caso di comunicazione di tipo pull.",
+"C": "gli intermediari commerciali nel caso di comunicazione di tipo pull."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (canale e tipo di comunicazione)",
+"options": {
+"A": "Se un'azienda usa un canale distributivo indiretto, l'attività di comunicazione di prodotto dell'azienda può essere solo di tipo pull.",
+"B": "Se un'azienda usa un canale distributivo indiretto, l'attività di comunicazione di prodotto dell'azienda può essere sia di tipo pull che di tipo push.",
+"C": "Se un'azienda usa un canale distributivo diretto, l'attività di comunicazione di prodotto dell'azienda può essere solo di tipo pull."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (imbuto promozionale)",
+"options": {
+"A": "L'imbuto promozionale classifica gli strumenti di comunicazione dal punto di vista del loro effetto informativo e persuasivo.",
+"B": "Man mano che si scende nell'imbuto promozionale si accorcia il tempo che mediamente passa fra l'attività di comunicazione e l'eventuale vendita che ne consegue.",
+"C": "Man mano che si scende nell'imbuto promozionale si allarga la platea raggiunta dallo strumento di comunicazione."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (pubblicità, promozioni, pubbliche relazioni)",
+"options": {
+"A": "La pubblicità ha un effetto persuasivo inferiore alle promozioni.",
+"B": "Le pubbliche relazioni sono uno dei possibili strumenti della comunicazione.",
+"C": "Le promozioni hanno un effetto persuasivo inferiore alle pubbliche relazioni."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (merchandising e pubblicità)",
+"options": {
+"A": "Il merchandising è l'attività di comunicazione al punto vendita.",
+"B": "La pubblicità ha un effetto persuasivo superiore alle promozioni.",
+"C": "Il merchandising ha un effetto persuasivo superiore alla pubblicità."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (direct marketing e pubblicity)",
+"options": {
+"A": "Il direct marketing è uno dei possibili strumenti della comunicazione.",
+"B": "La pubblicity consiste nella divulgazione di informazioni sull'azienda e/o i suoi prodotti da parte di soggetti terzi.",
+"C": "Il direct marketing indica le attività di comunicazione fatte di persona."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (strumenti di comunicazione e promozioni)",
+"options": {
+"A": "Il direct marketing fa parte degli strumenti di comunicazione.",
+"B": "Le promozioni sono rivolte solo ai clienti finali.",
+"C": "La forza vendita è uno strumento di comunicazione."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale dei seguenti strumenti di comunicazione ha un effetto più rapido sulle vendite dell'azienda?",
+"options": {
+"A": "Le pubbliche relazioni",
+"B": "Le promozioni",
+"C": "La pubblicità"
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? La curva del ciclo di vita del prodotto:",
+"options": {
+"A": "descrive l'andamento delle vendite del prodotto in funzione del tempo.",
+"B": "può essere costruita a vari livelli di aggregazione.",
+"C": "comprende sempre cinque fasi."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Con riferimento alle diverse fasi del ciclo di vita di un prodotto, quale delle seguenti affermazioni è falsa?",
+"options": {
+"A": "La fase di maturità è caratterizzata da tassi di sviluppo della domanda positivi ma decrescenti.",
+"B": "La fase di saturazione è caratterizzata da volumi di vendita pressoché costanti.",
+"C": "La fase di introduzione è caratterizzata da tassi di sviluppo della domanda positivi ed elevati.",
+"D": "La fase di declino è caratterizzata da tassi di sviluppo della domanda negativi."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "In quale fase del ciclo di vita di un prodotto il grado di personalizzazione del prodotto tende a essere più elevato?",
+"options": {
+"A": "Introduzione",
+"B": "Sviluppo",
+"C": "Saturazione",
+"D": "Declino"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "L'analisi del mercato di vendita è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "marketing",
+"B": "vendite",
+"C": "ricerca e sviluppo",
+"D": "amministrazione"
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti (sotto)funzioni sicuramente non è coinvolta nelle attività di comunicazione?",
+"options": {
+"A": "marketing",
+"B": "vendite",
+"C": "logistica manifatturiera",
+"D": "sistemi informativi"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "La promozione dei prodotti è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "logistica manifatturiera",
+"B": "sistemi informativi",
+"C": "marketing",
+"D": "qualità"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (attività della sottofunzione marketing)",
+"options": {
+"A": "La sottofunzione marketing svolge solo attività di studio del mercato di sbocco.",
+"B": "La sottofunzione marketing svolge attività di promozione, distribuzione e vendita.",
+"C": "La sottofunzione marketing svolge attività di studio del mercato di sbocco.",
+"D": "La sottofunzione marketing svolge attività di studio del mercato di sbocco e definizione della strategia aziendale."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "L'analisi della concorrenza e dei suoi prodotti è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "vendite",
+"B": "produzione",
+"C": "progettazione",
+"D": "marketing"
+},
+"correct": "D"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "La definizione della scontistica è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "marketing",
+"B": "vendite",
+"C": "logistica",
+"D": "amministrazione"
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: distribuzione, prezzo, comunicazione, ciclo di vita, vendite",
+"type": "mcq",
+"question": "Quale fra le seguenti attività è a cavallo fra marketing e vendite?",
+"options": {
+"A": "Scelta e dimensionamento della forza vendita.",
+"B": "Inserimento degli ordini cliente a sistema informativo.",
+"C": "Formulazione delle previsioni di vendita.",
+"D": "Formulazione di offerte a potenziali clienti."
+},
+"correct": "C"
+}
+]

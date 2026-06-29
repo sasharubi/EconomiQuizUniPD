@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quiz di Economia</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0c0e16; --bg2:#11142010;
+    --surface:#171a27; --surface2:#1f2436; --surface3:#272d44;
+    --accent:#5b95f9; --accent2:#7c5cff;
+    --green:#26d07c; --red:#ff5f6d; --amber:#ffb454;
+    --text:#eef1f8; --muted:#98a1bd; --border:#2a3046; --border2:#363d58;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px;line-height:1.5;overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;}
+  body{
+    padding-bottom:92px;
+    background:
+      radial-gradient(1100px 520px at 80% -8%, rgba(124,92,255,.16), transparent 60%),
+      radial-gradient(900px 500px at -10% 0%, rgba(91,149,249,.16), transparent 55%),
+      var(--bg);
+    min-height:100vh;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  .wrap{max-width:880px;margin:0 auto;padding:22px 16px;}
+  h1{font-size:28px;margin:0;letter-spacing:-.5px;font-weight:800;}
+  h2{font-size:21px;margin:0 0 16px;font-weight:700;letter-spacing:-.3px;}
+  .muted{color:var(--muted);}
+  .small{font-size:14px;}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
+  .spread{justify-content:space-between;}
+  .fadein{animation:fade .25s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:52px;padding:13px 20px;border-radius:14px;border:none;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;font-size:16px;font-weight:700;cursor:pointer;width:100%;
+    box-shadow:0 8px 20px rgba(91,149,249,.28);
+    transition:filter .15s,transform .06s,box-shadow .15s;}
+  .btn:hover{filter:brightness(1.06);}
+  .btn:active{transform:translateY(1px) scale(.99);}
+  .btn.secondary{background:var(--surface2);color:var(--text);
+    border:1px solid var(--border2);box-shadow:none;}
+  .btn.ghost{background:transparent;border:1px solid var(--border2);color:var(--muted);box-shadow:none;}
+  .btn:disabled{opacity:.5;cursor:default;}
+
+  .card{background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);padding:20px;margin-bottom:14px;box-shadow:var(--shadow);}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:13px;}
+
+  .topic-card{position:relative;background:var(--surface);
+    border:1px solid var(--border);border-radius:var(--radius);
+    padding:17px 17px 17px 19px;cursor:pointer;overflow:hidden;
+    transition:border-color .15s,transform .08s,box-shadow .15s;}
+  .topic-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(var(--accent),var(--accent2));opacity:.85;}
+  .topic-card:hover{border-color:var(--border2);transform:translateY(-2px);box-shadow:var(--shadow);}
+  .topic-card:active{transform:scale(.99);}
+  .topic-card .name{font-weight:700;font-size:15.5px;margin-bottom:11px;line-height:1.35;}
+  .pill{display:inline-block;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;
+    background:var(--surface3);color:var(--muted);}
+  .pill.good{background:rgba(38,208,124,.16);color:#74e6ad;}
+  .pill.bad{background:rgba(255,95,109,.16);color:#ff9ba3;}
+  .pill.mid{background:rgba(255,180,84,.16);color:#ffce8e;}
+
+  .progressbar{height:9px;background:var(--surface2);border-radius:8px;overflow:hidden;margin:12px 0;}
+  .progressbar > div{height:100%;border-radius:8px;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));
+    width:0;transition:width .3s ease;}
+
+  .opt{display:flex;align-items:center;gap:13px;width:100%;text-align:left;
+    background:var(--surface2);border:1.5px solid var(--border2);border-radius:14px;
+    padding:15px 16px;margin-bottom:11px;color:var(--text);font-size:16.5px;
+    cursor:pointer;min-height:54px;transition:border-color .12s,background .12s,transform .06s;}
+  .opt:hover{border-color:var(--accent);}
+  .opt:active{transform:scale(.995);}
+  .opt .lab{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
+    background:var(--surface3);color:var(--accent);font-weight:800;font-size:14px;}
+  .opt.correct{border-color:var(--green);background:rgba(38,208,124,.13);}
+  .opt.correct .lab{background:var(--green);color:#06210f;}
+  .opt.wrong{border-color:var(--red);background:rgba(255,95,109,.13);}
+  .opt.wrong .lab{background:var(--red);color:#2c0509;}
+  .opt.locked{cursor:default;}
+
+  .feedback{margin:4px 0 14px;font-weight:700;display:flex;align-items:center;gap:8px;}
+  .feedback.ok{color:var(--green);}
+  .feedback.no{color:var(--red);}
+
+  table{width:100%;border-collapse:collapse;font-size:14px;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--border);}
+  th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px;}
+  tr:last-child td{border-bottom:none;}
+
+  select{background:var(--surface2);color:var(--text);border:1px solid var(--border2);
+    border-radius:11px;padding:12px;font-size:15px;min-height:48px;outline:none;}
+  select:focus{border-color:var(--accent);}
+
+  nav.bottom{position:fixed;left:0;right:0;bottom:0;
+    background:rgba(18,21,33,.86);backdrop-filter:blur(14px);
+    border-top:1px solid var(--border);display:flex;
+    padding-bottom:env(safe-area-inset-bottom);z-index:50;}
+  nav.bottom button{flex:1;background:none;border:none;color:var(--muted);
+    padding:11px 4px;font-size:11.5px;font-weight:600;cursor:pointer;
+    display:flex;flex-direction:column;align-items:center;gap:4px;min-height:62px;
+    transition:color .15s;}
+  nav.bottom button.active{color:var(--accent);}
+  nav.bottom .ico{font-size:21px;}
+
+  .stat{flex:1;min-width:120px;background:var(--surface);border:1px solid var(--border);
+    border-radius:16px;padding:16px;text-align:center;box-shadow:var(--shadow);}
+  .stat .big{font-size:27px;font-weight:800;letter-spacing:-.5px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .backbtn{display:inline-flex;align-items:center;gap:7px;background:var(--surface2);
+    border:1px solid var(--border2);color:var(--text);border-radius:12px;
+    padding:10px 15px;font-size:14.5px;font-weight:600;cursor:pointer;min-height:44px;
+    transition:border-color .15s,transform .06s;}
+  .backbtn:hover{border-color:var(--accent);}
+  .backbtn:active{transform:scale(.97);}
+  .reveal{cursor:pointer;color:var(--accent);font-size:14px;font-weight:600;user-select:none;}
+  .hidden{display:none;}
+  .center{text-align:center;}
+  .scorebig{font-size:54px;font-weight:800;letter-spacing:-1px;line-height:1.1;margin:6px 0;}
+  .badge{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:9px;
+    background:var(--surface2);color:var(--muted);border:1px solid var(--border);}
+  .qtext{font-size:19px;font-weight:600;margin-bottom:18px;white-space:pre-wrap;line-height:1.45;}
+  .donut{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;margin:6px auto 14px;}
+  .donut .inner{width:90px;height:90px;border-radius:50%;background:var(--surface);
+    display:grid;place-items:center;font-size:26px;font-weight:800;}
+</style>
+</head>
+<body>
+<div id="app" class="wrap"></div>
+
+<nav class="bottom">
+  <button data-nav="home"><span class="ico">🏠</span>Home</button>
+  <button data-nav="progress"><span class="ico">📈</span>Progressi</button>
+  <button data-nav="wrong"><span class="ico">🎯</span>Errori</button>
+</nav>
+
+<script>
+const app = document.getElementById('app');
+const api = (p,o)=>fetch('/api'+p,o).then(r=>r.json());
+const esc = s => (s==null?'':String(s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const fmtDate = s => { try{return new Date(s+(s.endsWith('Z')?'':'Z')).toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});}catch(e){return s;} };
+const MODE_IT = {all:'Tutti', topic:'Argomento', wrong:'Errori'};
+
+let Q = null;
+
+function setNav(view){
+  document.querySelectorAll('nav.bottom button').forEach(b=>b.classList.toggle('active', b.dataset.nav===view));
+}
+window.addEventListener('hashchange', route);
+window.addEventListener('DOMContentLoaded', route);
+document.querySelectorAll('nav.bottom button').forEach(b=>b.onclick=()=>location.hash='#'+b.dataset.nav);
+
+function route(){
+  const view=(location.hash||'#home').slice(1).split('?')[0];
+  if(view==='quiz'){setNav('home');renderQuiz();}
+  else if(view==='results'){setNav('home');renderResults();}
+  else if(view==='progress'){setNav('progress');renderProgress();}
+  else if(view==='wrong'){setNav('wrong');renderWrong();}
+  else {setNav('home');renderHome();}
+}
+
+// ============================================================ HOME
+async function renderHome(){
+  app.innerHTML='<p class="muted">Caricamento…</p>';
+  const [topics, progress] = await Promise.all([api('/topics'), api('/progress')]);
+  const totalQ = topics.reduce((a,t)=>a+t.question_count,0);
+  let html = `
+    <div class="fadein">
+    <div class="row spread" style="margin-bottom:6px">
+      <h1>Quiz di Economia</h1>
+    </div>
+    <div class="row small muted" style="margin-bottom:18px">
+      <span class="badge">${totalQ} domande</span>
+      <span class="badge">${progress.length} sessioni svolte</span>
+    </div>
+    <div class="row" style="margin-bottom:20px">
+      <button class="btn" onclick="startQuiz('all',null,'Tutti gli argomenti')">▶︎ Quiz su tutti gli argomenti</button>
+      <button class="btn secondary" onclick="location.hash='#wrong'">🎯 Rivedi le domande sbagliate</button>
+    </div>
+    <h2>Argomenti</h2>
+    <div class="grid">`;
+  for(const t of topics){
+    let pill = `<span class="pill">Non affrontato</span>`;
+    if(t.accuracy!=null){
+      const cls = t.accuracy>=70?'good':t.accuracy>=50?'mid':'bad';
+      pill = `<span class="pill ${cls}">${t.accuracy}% corrette</span>`;
+    }
+    html += `
+      <div class="topic-card" onclick='startQuiz("topic",${t.id},${JSON.stringify(t.name)})'>
+        <div class="name">${esc(t.name)}</div>
+        <div class="row spread">
+          <span class="pill">${t.question_count} domande</span>
+          ${pill}
+        </div>
+      </div>`;
+  }
+  html += `</div></div>`;
+  app.innerHTML = html;
+}
+
+// ============================================================ QUIZ
+async function startQuiz(mode, topicId, topicName){
+  app.innerHTML='<p class="muted">Preparazione quiz…</p>';
+  let url = `/questions?mode=${mode}&limit=20`;
+  if(mode==='topic') url+=`&topic_id=${topicId}`;
+  const questions = await api(url);
+  if(!questions.length){
+    alert(mode==='wrong'
+      ? 'Nessuna domanda sbagliata per ora — completa prima un quiz!'
+      : 'Nessuna domanda trovata per questa selezione.');
+    location.hash='#home'; return;
+  }
+  const s = await api('/sessions',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({mode, topic_id:topicId, total_questions:questions.length})});
+  Q = {questions, idx:0, sessionId:s.session_id, mode, topicId, topicName,
+       correct:0, locked:false};
+  if(location.hash==='#quiz') renderQuiz(); else location.hash='#quiz';
+}
+
+function renderQuiz(){
+  if(!Q){ location.hash='#home'; return; }
+  if(Q.idx>=Q.questions.length){ return renderQuizDone(); }
+  const q = Q.questions[Q.idx], n = Q.questions.length;
+  const pct = Math.round(Q.idx/n*100);
+  let opts='';
+  for(const [k,v] of Object.entries(q.options)){
+    const lab = k==='True'?'V':k==='False'?'F':k;
+    opts += `<button class="opt" data-k="${k}" onclick="answer('${k}')">
+      <span class="lab">${lab}</span><span>${esc(v)}</span></button>`;
+  }
+  app.innerHTML = `
+    <div class="fadein">
+    <div class="row spread" style="margin-bottom:9px">
+      <button class="backbtn" onclick="quitQuiz()">← Esci dal quiz</button>
+      <span class="muted small">Domanda ${Q.idx+1} / ${n}</span>
+    </div>
+    <div class="small muted" style="margin-bottom:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(Q.topicName)}</div>
+    <div class="progressbar"><div style="width:${pct}%"></div></div>
+    <div class="card">
+      <div class="qtext">${esc(q.question)}</div>
+      <div id="opts">${opts}</div>
+      <div id="fb"></div>
+      <button id="nextbtn" class="btn hidden" onclick="nextQ()">Avanti →</button>
+    </div></div>`;
+}
+
+async function answer(k){
+  if(Q.locked) return;
+  Q.locked=true;
+  const q = Q.questions[Q.idx];
+  const res = await api(`/sessions/${Q.sessionId}/answer`,{method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({question_id:q.id, user_answer:k})});
+  if(res.is_correct) Q.correct++;
+  document.querySelectorAll('.opt').forEach(el=>{
+    el.classList.add('locked'); el.onclick=null;
+    const key=el.dataset.k;
+    if(key===String(res.correct_answer)) el.classList.add('correct');
+    else if(key===k) el.classList.add('wrong');
+  });
+  const fb=document.getElementById('fb');
+  if(res.is_correct){ fb.className='feedback ok'; fb.innerHTML='✓ Corretto!'; }
+  else { fb.className='feedback no';
+    fb.innerHTML='✗ Sbagliato — risposta corretta: '+labelFor(res.correct_answer); }
+  document.getElementById('nextbtn').classList.remove('hidden');
+}
+
+function labelFor(key){
+  if(key==='True') return 'Vero'; if(key==='False') return 'Falso'; return key;
+}
+
+function nextQ(){
+  Q.idx++; Q.locked=false;
+  Q.idx>=Q.questions.length ? renderQuizDone() : renderQuiz();
+}
+
+function quitQuiz(){
+  if(Q && Q.idx < Q.questions.length && !confirm('Vuoi uscire dal quiz? I progressi di questa sessione non saranno salvati come completati.')) return;
+  Q=null; location.hash='#home';
+}
+
+async function renderQuizDone(){
+  await api(`/sessions/${Q.sessionId}/complete`,{method:'POST',
+    headers:{'Content-Type':'application/json'},body:'{}'});
+  const n=Q.questions.length, c=Q.correct, pct=Math.round(c/n*100);
+  const col = pct>=70?'var(--green)':pct>=50?'var(--amber)':'var(--red)';
+  const msg = pct>=80?'Ottimo lavoro! 🎉':pct>=60?'Ben fatto! 👍':pct>=40?'Continua così 💪':'Da ripassare 📚';
+  app.innerHTML=`
+    <div class="fadein card center">
+      <div class="muted small" style="margin-bottom:6px">${esc(Q.topicName)}</div>
+      <div class="donut" style="background:conic-gradient(${col} ${pct*3.6}deg, var(--surface2) 0)">
+        <div class="inner" style="color:${col}">${pct}%</div>
+      </div>
+      <div style="font-size:20px;font-weight:700">Hai totalizzato ${c} / ${n} corrette</div>
+      <div class="muted" style="margin:6px 0 20px">${msg}</div>
+      <button class="btn" onclick="location.hash='#results'">Vedi risposte sbagliate</button>
+      <div style="height:10px"></div>
+      <button class="btn secondary" onclick='startQuiz(Q.mode, Q.topicId, ${JSON.stringify(Q?Q.topicName:"")})'>↻ Rigioca</button>
+      <div style="height:10px"></div>
+      <button class="btn ghost" onclick="location.hash='#home'">Torna alla Home</button>
+    </div>`;
+}
+
+// ============================================================ RISULTATI
+async function renderResults(){
+  if(!Q){ location.hash='#home'; return; }
+  const data = await api(`/sessions/${Q.sessionId}/results`);
+  let html=`<div class="fadein">
+    <div class="row" style="margin-bottom:14px"><button class="backbtn" onclick="location.hash='#home'">← Home</button></div>
+    <div class="row spread" style="margin-bottom:14px">
+      <h2 style="margin:0">Risposte sbagliate</h2>
+      <span class="badge">${data.score} / ${data.total}</span></div>`;
+  if(!data.wrong_questions.length){
+    html+=`<div class="card center"><div style="font-size:46px">🎉</div>
+      <div style="font-weight:700;margin-top:6px">Nessun errore — punteggio perfetto!</div></div>`;
+  }
+  for(const w of data.wrong_questions){
+    html+=`<div class="card">
+      <div style="font-weight:600;margin-bottom:12px;white-space:pre-wrap;line-height:1.45">${esc(w.question)}</div>
+      <div class="small" style="margin-bottom:4px"><span class="muted">La tua risposta:&nbsp;</span>
+        <span style="color:var(--red);font-weight:700">${esc(optText(w,w.user_answer))}</span></div>
+      <div class="small"><span class="muted">Corretta:&nbsp;</span>
+        <span style="color:var(--green);font-weight:700">${esc(optText(w,w.correct_answer))}</span></div>
+    </div>`;
+  }
+  html+=`<button class="btn ghost" onclick="location.hash='#home'">Torna alla Home</button></div>`;
+  app.innerHTML=html;
+}
+
+function optText(w,key){
+  if(key==null) return '—';
+  if(key==='True') return 'Vero'; if(key==='False') return 'Falso';
+  const v=(w.options||{})[key];
+  return v ? key+') '+v : key;
+}
+
+// ============================================================ PROGRESSI
+let chartRef=null;
+async function renderProgress(){
+  app.innerHTML='<p class="muted">Caricamento…</p>';
+  const [progress, topics] = await Promise.all([api('/progress'), api('/topics')]);
+  const done = progress.slice().reverse();
+  let totC=0,totT=0; progress.forEach(p=>{totC+=p.score;totT+=p.total;});
+  const overall = totT? Math.round(totC/totT*100):0;
+  const miss={};
+  progress.forEach(p=>{ if(p.total){ (miss[p.topic_name]=miss[p.topic_name]||{c:0,t:0}); miss[p.topic_name].c+=p.score; miss[p.topic_name].t+=p.total; }});
+  let worst='—',worstPct=101;
+  for(const[k,v]of Object.entries(miss)){const pct=v.c/v.t*100; if(pct<worstPct){worstPct=pct;worst=k;}}
+
+  let opts='<option value="">Tutti gli argomenti</option>';
+  topics.forEach(t=>opts+=`<option value="${esc(t.name)}">${esc(t.name)}</option>`);
+
+  app.innerHTML=`
+    <div class="fadein">
+    <div class="row" style="margin-bottom:12px"><button class="backbtn" onclick="location.hash='#home'">← Home</button></div>
+    <h2>Progressi</h2>
+    <div class="row" style="margin-bottom:16px">
+      <div class="stat"><div class="big">${progress.length}</div><div class="muted small">sessioni</div></div>
+      <div class="stat"><div class="big">${overall}%</div><div class="muted small">precisione totale</div></div>
+      <div class="stat"><div style="font-size:15px;font-weight:700;padding-top:6px;line-height:1.3">${esc(worst)}</div><div class="muted small">più sbagliato</div></div>
+    </div>
+    <div class="card">
+      <div class="row spread" style="margin-bottom:12px;gap:10px">
+        <strong>Punteggio per sessione</strong>
+        <select id="topicFilter">${opts}</select>
+      </div>
+      <div style="position:relative;height:220px;width:100%"><canvas id="chart"></canvas></div>
+    </div>
+    <div class="card">
+      <table><thead><tr><th>Data</th><th>Argomento</th><th>Mod.</th><th>Punti</th><th>%</th></tr></thead>
+      <tbody id="ptbody"></tbody></table>
+    </div></div>`;
+
+  function draw(filter){
+    const rows = filter? done.filter(p=>p.topic_name===filter):done;
+    if(chartRef) chartRef.destroy();
+    chartRef=new Chart(document.getElementById('chart'),{type:'line',
+      data:{labels:rows.map(p=>fmtDate(p.date)),
+        datasets:[{label:'% corrette',data:rows.map(p=>p.pct),
+          borderColor:'#5b95f9',borderWidth:2.5,
+          backgroundColor:(c)=>{const g=c.chart.ctx.createLinearGradient(0,0,0,180);
+            g.addColorStop(0,'rgba(91,149,249,.32)');g.addColorStop(1,'rgba(91,149,249,0)');return g;},
+          fill:true,tension:.3,pointRadius:4,pointHoverRadius:6,pointBackgroundColor:'#7c5cff'}]},
+      options:{responsive:true,maintainAspectRatio:false,
+        scales:{y:{min:0,max:100,ticks:{color:'#98a1bd',stepSize:25},grid:{color:'#232a40'}},
+          x:{ticks:{color:'#98a1bd',maxRotation:0,autoSkip:true},grid:{display:false}}},
+        plugins:{legend:{display:false}}}});
+    const tr=filter?progress.filter(p=>p.topic_name===filter):progress;
+    document.getElementById('ptbody').innerHTML = tr.length? tr.map(p=>`<tr>
+      <td>${fmtDate(p.date)}</td><td>${esc(p.topic_name)}</td>
+      <td>${MODE_IT[p.mode]||esc(p.mode)}</td><td>${p.score}/${p.total}</td>
+      <td style="font-weight:700;color:${p.pct>=70?'var(--green)':p.pct>=50?'var(--amber)':'var(--red)'}">${p.pct}%</td></tr>`).join('')
+      : '<tr><td colspan="5" class="muted">Nessuna sessione completata.</td></tr>';
+  }
+  document.getElementById('topicFilter').onchange=e=>draw(e.target.value);
+  draw('');
+}
+
+// ============================================================ ERRORI
+async function renderWrong(){
+  app.innerHTML='<p class="muted">Caricamento…</p>';
+  const rows = await api('/wrong-questions');
+  const topics=[...new Set(rows.map(r=>r.topic_name).filter(Boolean))];
+  let opts='<option value="">Tutti gli argomenti</option>';
+  topics.forEach(t=>opts+=`<option value="${esc(t)}">${esc(t)}</option>`);
+  let html=`<div class="fadein">
+    <div class="row" style="margin-bottom:12px"><button class="backbtn" onclick="location.hash='#home'">← Home</button></div>
+    <div class="row spread" style="margin-bottom:14px">
+      <h2 style="margin:0">Domande sbagliate</h2>
+      <span class="badge">${rows.length}</span></div>`;
+  if(!rows.length){
+    html+=`<div class="card center muted">Ancora nulla qui — completa un quiz e le domande sbagliate compariranno in questa raccolta.</div></div>`;
+    app.innerHTML=html; return;
+  }
+  html+=`<div class="row" style="margin-bottom:14px">
+    <select id="wf" style="flex:1">${opts}</select>
+    <button class="btn" style="width:auto;flex:none" onclick="quizWrong()">Allena su queste</button></div>
+    <div id="wlist"></div></div>`;
+  app.innerHTML=html;
+
+  function list(filter){
+    const rs=filter?rows.filter(r=>r.topic_name===filter):rows;
+    document.getElementById('wlist').innerHTML = rs.map((r,i)=>`
+      <div class="card">
+        <div class="row spread small muted" style="margin-bottom:9px;gap:8px">
+          <span style="max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.topic_name||'—')}</span>
+          <span><span class="pill bad">sbagliata ×${r.wrong_count}</span></span>
+        </div>
+        <div style="font-weight:600;margin-bottom:10px;white-space:pre-wrap;line-height:1.45">${esc(r.question)}</div>
+        <span class="reveal" onclick="document.getElementById('ans${i}').classList.toggle('hidden')">Mostra risposta ▾</span>
+        <div id="ans${i}" class="hidden small" style="margin-top:9px;color:var(--green);font-weight:700">
+          ${esc(optText(r, r.correct_answer))}</div>
+      </div>`).join('');
+  }
+  document.getElementById('wf').onchange=e=>list(e.target.value);
+  list('');
+}
+
+function quizWrong(){ startQuiz('wrong', null, 'Domande sbagliate'); }
+</script>
+</body>
+</html>

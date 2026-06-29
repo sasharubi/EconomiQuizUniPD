@@ -1,0 +1,202 @@
+[
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (tecniche di analisi del mercato)",
+"options": {
+"A": "Le tecniche quantitative di analisi del mercato producono dati più ricchi delle tecniche qualitative.",
+"B": "Le interviste strutturate prevedono che le domande e le possibili risposte siano interamente predefinite.",
+"C": "Le tecniche qualitative di analisi del mercato utilizzano interviste semi-strutturate o non strutturate."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (segmento di mercato)",
+"options": {
+"A": "Un segmento di mercato è un gruppo di clienti per i quali è possibile definire lo stesso marketing mix.",
+"B": "Segmenti di mercato diversi sono sempre serviti con marketing mix diversi.",
+"C": "La segmentazione del mercato ha l'obiettivo di identificare un numero limitato di segmenti di mercato."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Nel marketing differenziato si cerca di:",
+"options": {
+"A": "raggiungere un segmento diverso dai concorrenti.",
+"B": "differenziare i prodotti dalla concorrenza.",
+"C": "raggiungere segmenti diversi con prodotti diversi."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Nel marketing indifferenziato si cerca di:",
+"options": {
+"A": "raggiungere gli stessi segmenti di mercato dei concorrenti.",
+"B": "raggiungere un segmento specifico.",
+"C": "raggiungere molti segmenti con un solo prodotto."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Nel marketing concentrato si cerca di:",
+"options": {
+"A": "raggiungere un segmento diverso dai concorrenti.",
+"B": "raggiungere un segmento specifico.",
+"C": "raggiungere molti segmenti con un solo prodotto."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (mappe percettive)",
+"options": {
+"A": "Le mappe percettive sono utili per decidere come posizionare la propria offerta rispetto a quella dei concorrenti in un segmento obiettivo.",
+"B": "Le dimensioni utilizzate nelle mappe percettive sono sempre e solo caratteristiche funzionali o prestazionali del prodotto.",
+"C": "La costruzione di mappe percettive presuppone di aver analizzato clienti e concorrenti."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti politiche commerciali non fa parte del marketing mix?",
+"options": {
+"A": "Politica di prezzo",
+"B": "Politica di prodotto",
+"C": "Politica di vendita",
+"D": "Politica di distribuzione"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Il marketing operativo include: (prima versione)",
+"options": {
+"A": "l'analisi dei clienti",
+"B": "la segmentazione del mercato",
+"C": "le scelte su prodotto, prezzo, distribuzione e comunicazione"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Il marketing operativo include: (seconda versione)",
+"options": {
+"A": "l'analisi dei concorrenti",
+"B": "la scelta dei segmenti-obiettivo",
+"C": "la definizione del marketing mix"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (4 P del marketing strategico)",
+"options": {
+"A": "Le quattro P del marketing strategico sono: product, price, placement e promotion.",
+"B": "Le quattro P del marketing strategico sono: probing, partitioning, prioritizing e positioning.",
+"C": "Il marketing strategico include la definizione del marketing mix per ciascun segmento obiettivo."
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (bisogni del cliente)",
+"options": {
+"A": "La modalità di risposta al mercato va scelta fra le seguenti alternative: risposta base, risposta attesa e risposta estesa.",
+"B": "Un prodotto può soddisfare solo bisogni di tipo funzionale.",
+"C": "Un prodotto può soddisfare il bisogno del cliente di esprimere la propria personalità."
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Se un prodotto dà solo i benefici minimi attesi dal cliente finale, si dice che il prodotto dà ai bisogni del cliente finale:",
+"options": {
+"A": "una risposta base",
+"B": "una risposta attesa",
+"C": "una risposta estesa"
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Se un prodotto ha le caratteristiche per soddisfare tutti e soli i bisogni espressi dal cliente finale, si dice che il prodotto dà ai bisogni del cliente finale:",
+"options": {
+"A": "una risposta base",
+"B": "una risposta attesa",
+"C": "una risposta estesa"
+},
+"correct": "B"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Se un prodotto ha le caratteristiche per soddisfare bisogni latenti del cliente finale che quest'ultimo non era abituato a vedere soddisfatti, si dice che il prodotto dà ai bisogni del cliente finale:",
+"options": {
+"A": "una risposta base",
+"B": "una risposta attesa",
+"C": "una risposta estesa"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale dei seguenti tipi di risposta ai bisogni dei clienti finali è più coerente con una strategia competitiva di differenziazione?",
+"options": {
+"A": "Una risposta base",
+"B": "Una risposta attesa",
+"C": "Una risposta estesa"
+},
+"correct": "C"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (prodotto standard, configurato, speciale)",
+"options": {
+"A": "Si parla di prodotto standard solo quando non si offrono varianti diverse di quel prodotto.",
+"B": "Si parla di prodotto configurato quando il cliente finale configura una variante del prodotto combinando opzioni interamente predefinite dall'azienda.",
+"C": "Si parla di prodotto speciale quando il cliente finale richiede anche caratteristiche del prodotto non predefinite dall'azienda."
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quando l'ordine di un cliente richiede di fare attività di produzione ad hoc per quel cliente, ma non attività di progettazione ad hoc, si parla di:",
+"options": {
+"A": "prodotto speciale",
+"B": "prodotto configurato",
+"C": "prodotto standard"
+},
+"correct": "A"
+},
+{
+"topic": "F3 - Commerciale: marketing strategico/operativo, leva prodotto",
+"type": "mcq",
+"question": "Quale fra le seguenti modalità di risposta al mercato è più coerente con l'offerta di prodotti configurati?",
+"options": {
+"A": "Ship-to-stock",
+"B": "Make-to-stock",
+"C": "Assemble-to-order",
+"D": "Purchase-to-order"
+},
+"correct": "C"
+}
+]

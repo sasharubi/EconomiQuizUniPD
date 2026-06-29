@@ -1,0 +1,282 @@
+[
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni non è sempre vera? (manifestazione finanziaria dei costi)",
+"options": {
+"A": "Le quote di ammortamento di un bene strumentale pagato alla consegna sono costi contabili a manifestazione finanziaria anticipata.",
+"B": "La quota di TFR dello stipendio mensile di un dipendente di un'azienda con meno di 50 dipendenti che abbia optato per lasciare il TFR in azienda è un costo contabile a manifestazione finanziaria differita.",
+"C": "Il costo delle materie prime consumate è un costo contabile a manifestazione finanziaria anticipata."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale dei seguenti non è un costo opportunità?",
+"options": {
+"A": "Costo di mancata vendita dovuto a capacità produttiva scarsa.",
+"B": "Costo di mancata vendita dovuto a guasto di un macchinario.",
+"C": "Costo del personale."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (costo contabile, spesa, costo opportunità)",
+"options": {
+"A": "A un costo contabile corrisponde sempre temporalmente una spesa.",
+"B": "A una spesa corrisponde sempre un costo contabile.",
+"C": "Un costo opportunità è un mancato profitto."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (spese e costi)",
+"options": {
+"A": "Le spese sono uscite di denaro.",
+"B": "A un costo corrisponde sempre una spesa.",
+"C": "I costi rappresentano una perdita di valore."
+},
+"correct": "B"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (costi come fatto finanziario)",
+"options": {
+"A": "Esistono costi cui non corrispondono delle spese.",
+"B": "Costi contabili e spese sono sfasati nel tempo.",
+"C": "I costi sono un fatto finanziario."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (costi opportunità)",
+"options": {
+"A": "I costi opportunità sono chiamati anche costi figurativi.",
+"B": "I costi opportunità sono utili per prendere decisioni.",
+"C": "I costi opportunità sono registrati dalla contabilità aziendale."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (oggetto di costo)",
+"options": {
+"A": "Un oggetto di costo è sempre un materiale o un prodotto finito.",
+"B": "Un oggetto di costo è sempre qualcosa di tangibile.",
+"C": "Un oggetto di costo è un qualsiasi scopo per cui si impiegano risorse con un valore economico."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (costi industriali e di trasformazione)",
+"options": {
+"A": "I costi di logistica distributiva fanno parte dei costi industriali.",
+"B": "I costi di trasformazione fanno parte dei costi industriali.",
+"C": "I costi dei materiali indiretti consumati dalle operations fino ai cancelli della fabbrica fanno parte dei costi di trasformazione."
+},
+"correct": "A"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (manodopera diretta e indiretta)",
+"options": {
+"A": "Il costo della manodopera diretta è sempre un costo diretto.",
+"B": "Il costo della manodopera indiretta è sempre un costo indiretto, qualsiasi sia l'oggetto di costo considerato.",
+"C": "La manodopera indiretta non è coinvolta nello svolgimento delle attività di trasformazione."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni NON è necessariamente vera? (costo diretto)",
+"options": {
+"A": "Se un fattore produttivo è utilizzato in maniera completa ed esclusiva per un oggetto di costo, il costo del fattore produttivo è diretto rispetto a questo oggetto.",
+"B": "Se un fattore produttivo è utilizzato per più oggetti di costo e si misura la quantità effettiva di fattore produttivo utilizzata per ognuno di questi oggetti, il costo del fattore produttivo è diretto rispetto ciascuno di essi.",
+"C": "Se un fattore produttivo è utilizzato interamente per più oggetti di costo e si misura la quantità effettiva di fattore produttivo utilizzata per ognuno di questi oggetti, il costo del fattore produttivo è diretto rispetto ciascuno di essi."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (costo indiretto)",
+"options": {
+"A": "Un costo indiretto rispetto a un oggetto di costo può essere attribuito a quell'oggetto di costo solo in maniera arbitraria.",
+"B": "Un costo indiretto riguarda un fattore produttivo impiegato per almeno due oggetti di costo differenti.",
+"C": "Rispetto all'intera impresa, tutti i costi sono indiretti."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Se per un fattore produttivo usato interamente per due o più oggetti di costo è in teoria possibile misurare la quantità effettivamente impiegata per ciascun oggetto di costo, quale delle seguenti affermazioni è sicuramente vera?",
+"options": {
+"A": "Il costo del fattore produttivo è diretto rispetto agli oggetti di costo in questione.",
+"B": "Il costo del fattore produttivo è indiretto rispetto agli oggetti di costo in questione.",
+"C": "Il costo del fattore produttivo è diretto o indiretto a seconda che si misurino effettivamente o meno i volumi fisici d'impiego."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Se per un fattore produttivo usato per due o più oggetti di costo si misura la quantità effettivamente impiegata per ciascun oggetto di costo, quale delle seguenti affermazioni è sicuramente vera?",
+"options": {
+"A": "Il costo del fattore produttivo è diretto rispetto agli oggetti di costo in questione.",
+"B": "Il costo del fattore produttivo è indiretto rispetto agli oggetti di costo in questione.",
+"C": "Il costo del fattore produttivo è diretto o indiretto a seconda che il fattore produttivo venga usato in maniera completa o meno per gli oggetti di costo in questione."
+},
+"correct": "A"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Con riferimento a un'azienda multiprodotto, quale delle seguenti affermazioni è vera? (manodopera)",
+"options": {
+"A": "Il costo della manodopera diretta è sempre un costo diretto, a prescindere dall'oggetto di costo.",
+"B": "Il costo della manodopera indiretta è sempre un costo indiretto, a prescindere dall'oggetto di costo.",
+"C": "Il costo della manodopera diretta può essere diretto o indiretto, a seconda dell'oggetto di costo."
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (costi industriali)",
+"options": {
+"A": "I costi industriali sono i costi della funzione operations.",
+"B": "I costi industriali sono la somma dei costi delle materie prime e dei loro costi di trasformazione.",
+"C": "I costi di stoccaggio dei prodotti finiti presso le filiali di vendita sono costi industriali.",
+"D": "I costi industriali sono la somma dei costi dei materiali diretti e dei loro costi di trasformazione."
+},
+"correct": "D"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo della pulizia di uno stabilimento che produce prodotti diversi è:",
+"options": {
+"A": "un costo diretto",
+"B": "un costo indiretto",
+"C": "un costo diretto rispetto allo stabilimento",
+"D": "un costo non industriale"
+},
+"correct": "D"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? L'ammortamento dell'impianto antiincendio in uno stabilimento che produce prodotti diversi è:",
+"options": {
+"A": "un costo indiretto",
+"B": "un costo diretto rispetto allo stabilimento",
+"C": "un costo diretto"
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? L'ammortamento di un'attrezzatura dedicata a un prodotto, utilizzata in uno stabilimento multiprodotto è:",
+"options": {
+"A": "un costo industriale",
+"B": "un costo indiretto",
+"C": "un costo diretto rispetto allo stabilimento",
+"D": "un costo diretto"
+},
+"correct": "B"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo del responsabile della manutenzione di uno stabilimento che produce prodotti diversi è:",
+"options": {
+"A": "un costo diretto",
+"B": "un costo indiretto",
+"C": "un costo industriale",
+"D": "un costo diretto rispetto allo stabilimento"
+},
+"correct": "A"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo di una campagna promozionale per uno specifico prodotto è:",
+"options": {
+"A": "un costo diretto",
+"B": "un costo non industriale",
+"C": "un costo indiretto"
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo del personale amministrativo di un'azienda che produce più prodotti è:",
+"options": {
+"A": "un costo indiretto",
+"B": "un costo diretto",
+"C": "un costo non industriale"
+},
+"correct": "B"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo di una consulenza per una riorganizzazione complessiva di un'azienda che vende più prodotti è:",
+"options": {
+"A": "un costo diretto",
+"B": "un costo non industriale",
+"C": "un costo diretto rispetto all'azienda"
+},
+"correct": "A"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? Gli stipendi degli addetti alle vendite di un'azienda che vende più prodotti sono:",
+"options": {
+"A": "un costo diretto",
+"B": "un costo diretto dell'ufficio vendite",
+"C": "un costo industriale"
+},
+"correct": "B"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti voci di costo è un costo industriale?",
+"options": {
+"A": "Costi amministrativi",
+"B": "Costi di stoccaggio dei prodotti finiti presso le filiali di vendita.",
+"C": "Costi di stoccaggio dei prodotti finiti in fabbrica.",
+"D": "Costi commerciali"
+},
+"correct": "C"
+},
+{
+"topic": "C1 - Concetti di costo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (costi di trasformazione)",
+"options": {
+"A": "I costi di trasformazione non includono mai costi di materie prime.",
+"B": "I costi di trasformazione non includono i costi del magazzino prodotti finiti in fabbrica.",
+"C": "I costi di trasformazione includono i costi dei materiali indiretti consumati dalle operations fino ai cancelli della fabbrica."
+},
+"correct": "C"
+}
+]

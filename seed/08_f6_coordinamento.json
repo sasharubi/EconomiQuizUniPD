@@ -1,0 +1,159 @@
+[
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Le attività di trasformazione (nell'ipotesi che si avvalgono di macchinari) e quelle di manutenzione sono legate da interdipendenza:",
+"options": {
+"A": "solo generica",
+"B": "solo generica e sequenziale",
+"C": "anche reciproca",
+"D": "nessuna"
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Le attività di fabbricazione e assemblaggio sono legate da interdipendenza:",
+"options": {
+"A": "solo generica",
+"B": "solo generica e sequenziale",
+"C": "anche reciproca",
+"D": "nessuna"
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (interdipendenza tra attività)",
+"options": {
+"A": "Le attività di (ri)bilanciamento delle linee di assemblaggio e le attività di assemblaggio sono interdipendenti in maniera solo generica.",
+"B": "Le attività di riattrezzaggio e quelle di produzione sono interdipendenti in maniera solo generica e sequenziale.",
+"C": "Le attività di ingegnerizzazione di prodotto e di industrializzazione sono interdipendenti in maniera reciproca.",
+"D": "nessuna delle precedenti."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (tipi di interdipendenza)",
+"options": {
+"A": "Tutte le attività svolte in azienda hanno almeno un'interdipendenza generica fra loro.",
+"B": "Due attività caratterizzate da interdipendenza sequenziale sono anche caratterizzate da interdipendenza reciproca.",
+"C": "Se due attività interdipendenti devono essere svolte da persone diverse, allora vanno coordinate."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (relazioni laterali e meccanismi)",
+"options": {
+"A": "Due attività caratterizzate da interdipendenza reciproca sono anche caratterizzate da interdipendenza generica.",
+"B": "Le relazioni laterali sono un meccanismo di coordinamento concomitante.",
+"C": "Meccanismi di coordinamento preventivi e concomitanti si escludono a vicenda."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (relazioni laterali)",
+"options": {
+"A": "Nelle relazioni laterali il coordinamento avviene per mutuo adattamento.",
+"B": "Le relazioni laterali sono realizzate unicamente attraverso contatti diretti fra due pari grado all'interno dell'organizzazione.",
+"C": "Le relazioni laterali riducono il carico di lavoro del capo gerarchico comune per attività di coordinamento."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (scelta del meccanismo di coordinamento)",
+"options": {
+"A": "La scelta del/i meccanismo/i di coordinamento dipende dal grado di incertezza che caratterizza le attività da coordinare.",
+"B": "I piani/programmi permettono di far fronte ad alcuni imprevisti senza ricorrere al capo gerarchico comune.",
+"C": "Le procedure permettono di far fronte agli imprevisti senza ricorrere al capo gerarchico comune."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (meccanismi preventivi)",
+"options": {
+"A": "La selezione/formazione delle persone è un meccanismo di coordinamento preventivo.",
+"B": "Il capo gerarchico comune è un meccanismo di coordinamento preventivo.",
+"C": "Un piano di produzione coordina attività di produzione e vendita/distribuzione predefinendo degli obiettivi di produzione tempificati."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è vera? (struttura e meccanismi di coordinamento)",
+"options": {
+"A": "Le scelte su struttura organizzativa e meccanismi di coordinamento sono del tutto indipendenti.",
+"B": "Un team interfunzionale per lo sviluppo di un nuovo prodotto è un esempio di relazione laterale.",
+"C": "I meccanismi di coordinamento preventivo sono utilizzati solo quando non c'è alcuna incertezza sulle cose da fare."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (meccanismi di coordinamento concomitante)",
+"options": {
+"A": "Qualunque azienda utilizza anche meccanismi di coordinamento concomitante.",
+"B": "I meccanismi di coordinamento concomitante sono indispensabili per gestire imprevisti che generano conflitti di interesse fra pari grado.",
+"C": "I meccanismi di coordinamento concomitante prevedono sempre un mutuo adattamento."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Le procedure sono un meccanismo di coordinamento utilizzato:",
+"options": {
+"A": "quando il lavoro è stabile e ripetitivo.",
+"B": "solo in organizzazioni di grandi dimensioni.",
+"C": "solo nel lavoro amministrativo."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Le riunioni sono un meccanismo di coordinamento utilizzato:",
+"options": {
+"A": "quando le situazioni di lavoro sono stabili e ripetitive.",
+"B": "solo in organizzazioni di grandi dimensioni.",
+"C": "quando la prevedibilità delle situazioni di lavoro è bassa."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Per coordinare attività non ripetitive caratterizzate da un elevato grado di incertezza è conveniente ricorrere a:",
+"options": {
+"A": "gruppi di lavoro",
+"B": "piani/programmi",
+"C": "procedure"
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: interdipendenza e coordinamento",
+"type": "mcq",
+"question": "Per coordinare attività di tipo ripetitivo e stabili nel tempo è conveniente ricorrere a:",
+"options": {
+"A": "gruppi di lavoro",
+"B": "contatti diretti",
+"C": "procedure"
+},
+"correct": "C"
+}
+]

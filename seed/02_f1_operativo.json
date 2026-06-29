@@ -1,0 +1,341 @@
+[
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (flusso fisico e informativo)",
+"options": {
+"A": "In un sistema operativo, flusso fisico e flusso informativo hanno versi opposti.",
+"B": "Il flusso fisico va dai fornitori ai clienti.",
+"C": "Il flusso informativo governa il flusso fisico.",
+"D": "Il flusso informativo è sempre basato sulle richieste effettive dei clienti."
+},
+"correct": "D"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "La scelta della modalità di risposta al mercato riguarda:",
+"options": {
+"A": "come posizionare la propria offerta rispetto a quella dei concorrenti.",
+"B": "se utilizzare canali distributivi diretti o indiretti.",
+"C": "quali attività fare su previsione e quali su ordine nella sequenza acquisto-fabbricazione-montaggio-spedizione."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Un sistema produttivo che acquista i componenti del prodotto sulla base di previsioni di vendita e li assembla una volta che sono stati ricevuti gli ordini dei clienti si definisce di tipo:",
+"options": {
+"A": "make-to-order",
+"B": "make-to-stock",
+"C": "assemble-to-order",
+"D": "purchase-to-order"
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? Se i clienti sono disposti ad accettare un tempo di consegna pari al tempo necessario a svolgere le attività di assemblaggio e spedizione, allora:",
+"options": {
+"A": "L'azienda può rispondere al mercato in modalità purchase-to-order.",
+"B": "L'azienda può rispondere al mercato in modalità make-to-order.",
+"C": "L'azienda può rispondere al mercato in modalità make-to-stock."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Se i clienti sono disposti ad accettare un tempo di consegna pari al tempo necessario a svolgere le attività di assemblaggio e spedizione, allora:",
+"options": {
+"A": "L'azienda può rispondere al mercato in modalità make-to-stock.",
+"B": "L'azienda può rispondere al mercato in modalità assemble-to-order.",
+"C": "L'azienda può rispondere al mercato in modalità make-to-order."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Se i clienti sono disposti ad accettare un tempo di consegna pari al tempo necessario a svolgere le attività di fabbricazione, assemblaggio e spedizione, allora:",
+"options": {
+"A": "L'azienda può rispondere al mercato in modalità make-to-order.",
+"B": "L'azienda può rispondere al mercato in modalità purchase-to-order.",
+"C": "L'azienda può rispondere al mercato in modalità make-to-stock."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti iniziative aumenta il grado di integrazione verticale?",
+"options": {
+"A": "Diminuire la divisione verticale del lavoro all'interno dell'azienda.",
+"B": "Fare in proprio un'attività produttiva che in precedenza era svolta da terzi.",
+"C": "Migliorare lo scambio informativo e la collaborazione tra le funzioni aziendali."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti iniziative aumenta il grado di integrazione verticale a monte?",
+"options": {
+"A": "Iniziare a produrre in proprio un componente che in precedenza veniva acquistato.",
+"B": "Passare da una strategia distributiva indiretta a una di distribuzione diretta.",
+"C": "Far fare la manutenzione dei propri macchinari a una ditta esterna."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti iniziative aumenta il grado di integrazione verticale a valle?",
+"options": {
+"A": "Iniziare a produrre in proprio un componente che in precedenza veniva acquistato.",
+"B": "Distribuire in proprio i prodotti per i quali in precedenza si usava un fornitore di servizi logistici.",
+"C": "Far fare la manutenzione dei propri macchinari a una ditta esterna."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (politiche di manutenzione, prima)",
+"options": {
+"A": "La manutenzione ciclica permette di minimizzare i costi per ricambi.",
+"B": "La manutenzione degli impianti può avvenire secondo una politica di manutenzione correttiva.",
+"C": "La manutenzione degli impianti può avvenire secondo una politica di manutenzione preventiva."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (politiche di manutenzione, seconda)",
+"options": {
+"A": "La manutenzione a guasto permette di minimizzare i costi per ricambi.",
+"B": "La manutenzione correttiva ha il solo obiettivo di minimizzare i costi di mancata produzione.",
+"C": "La manutenzione degli impianti può avvenire secondo una politica di manutenzione su sintomo."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (attività e sottofunzioni operations)",
+"options": {
+"A": "Il controllo dei materiali in ingresso rientra fra le attività di assicurazione della qualità.",
+"B": "La definizione dei piani di produzione rientra fra le attività della logistica.",
+"C": "La selezione dei fornitori rientra fra le attività di programmazione della produzione.",
+"D": "La gestione delle scorte di semilavorati rientra fra le attività della logistica."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Le attività di assicurazione della qualità:",
+"options": {
+"A": "si limitano sempre e solo al controllo dei prodotti finiti.",
+"B": "si limitano sempre e solo al controllo dei prodotti finiti e dei materiali in ingresso.",
+"C": "possono riguardare prodotti finiti, materiali in ingresso e semilavorati."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (scorte di materie prime, prima)",
+"options": {
+"A": "Le scorte di materie prime aiutano ad assicurare la regolare alimentazione dei reparti produttivi.",
+"B": "Le scorte di materie prime permettono di fronteggiare l'incertezza sulle prestazioni dei fornitori.",
+"C": "Le scorte di materie prime permettono di svincolare i ritmi di produzione di due reparti diversi."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Le scorte di materie prime servono a:",
+"options": {
+"A": "far fronte a ritardi nell'avanzamento dei lavori.",
+"B": "svincolare i ritmi di produzione di due reparti diversi.",
+"C": "far fronte a ritardi nelle consegne da parte dei fornitori."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (scorte di sicurezza)",
+"options": {
+"A": "Le scorte di sicurezza servono a sfruttare la possibilità di ottenere sconti quantità.",
+"B": "Le scorte di sicurezza servono a fronteggiare ordini dei clienti superiori alle previsioni.",
+"C": "Le scorte di sicurezza servono a fronteggiare i ritardi di consegna da parte dei fornitori."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (scorte di ciclo e anticipatorie)",
+"options": {
+"A": "Le scorte di ciclo disaccoppiano nello spazio le attività di produzione e quelle di vendita.",
+"B": "Le scorte di ciclo disaccoppiano nel tempo le attività di produzione e quelle di vendita per effetto di lotti minimi di produzione e/o spedizione.",
+"C": "Le scorte anticipatorie disaccoppiano nel tempo le attività di produzione e quelle di vendita nel caso di stagionalità della domanda."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (scorte di transito, sicurezza, anticipatorie)",
+"options": {
+"A": "Le scorte di transito servono a disaccoppiare il punto in cui si vende un prodotto dal punto in cui lo si produce.",
+"B": "Le scorte di sicurezza servono a fronteggiare l'incertezza sulle prestazioni del sistema produttivo.",
+"C": "Le scorte anticipatorie disaccoppiano nello spazio le attività di produzione e quelle di vendita."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? La programmazione della produzione è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "logistica",
+"B": "operations",
+"C": "controllo di gestione"
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Le attività della programmazione della produzione includono:",
+"options": {
+"A": "monitorare l'efficienza dei reparti.",
+"B": "bilanciare una linea di montaggio.",
+"C": "definire che cosa, quanto e quando produrre in funzione delle esigenze commerciali.",
+"D": "programmare il livello di qualità dei prodotti."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "La gestione dei magazzini di prodotti finiti è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "marketing",
+"B": "logistica",
+"C": "produzione",
+"D": "vendite"
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "La gestione dei trasporti è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "marketing",
+"B": "vendite",
+"C": "logistica",
+"D": "amministrazione"
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "La ricerca e selezione dei fornitori è un'attività tipica della (sotto)funzione:",
+"options": {
+"A": "marketing",
+"B": "produzione",
+"C": "acquisti",
+"D": "amministrazione"
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (negoziazione, controllo, trasporto interno, ordini)",
+"options": {
+"A": "La negoziazione delle condizioni di fornitura rientra fra le attività di programmazione della produzione.",
+"B": "Il controllo dei prodotti finiti rientra fra le attività di assicurazione della qualità.",
+"C": "La scelta dei sistemi di trasporto interno rientra fra le attività della logistica manifatturiera.",
+"D": "L'emissione degli ordini di fornitura rientra fra le attività della logistica in entrata."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (trasporto interno rigido e layout)",
+"options": {
+"A": "Un sistema di trasporto interno rigido è adatto a un layout per prodotto.",
+"B": "Un sistema di trasporto interno rigido è adatto a un layout per processo.",
+"C": "Un sistema di trasporto interno rigido è adatto a un layout a celle."
+},
+"correct": "B"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (logica tradizionale selezione fornitori)",
+"options": {
+"A": "La logica tradizionale nella selezione dei fornitori punta a minimizzare i costi di acquisto.",
+"B": "La logica tradizionale nella selezione dei fornitori porta a relazioni stabili con i fornitori.",
+"C": "La logica tradizionale nella selezione dei fornitori porta ad avere pochi fornitori per ciascun materiale di acquisto."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (logistica in entrata)",
+"options": {
+"A": "La logistica in entrata si occupa della selezione e valutazione dei fornitori.",
+"B": "La logistica in entrata si occupa della definizione del piano degli acquisti e dell'emissione degli ordini di fornitura.",
+"C": "La logistica in entrata si occupa dell'acquisto delle materie prime soltanto."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (piano di produzione)",
+"options": {
+"A": "Un piano di produzione è un documento che definisce degli obiettivi di produzione per il futuro.",
+"B": "Un piano di produzione definisce obiettivi di produzione tempificati.",
+"C": "Un piano di produzione si basa sempre e solo su previsioni circa le richieste del mercato."
+},
+"correct": "C"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (modalità di risposta al mercato)",
+"options": {
+"A": "Una modalità di risposta al mercato make-to-stock è adatta a un sistema produttivo a prodotto singolo.",
+"B": "La scelta della modalità di risposta al mercato dipende dalla varietà di prodotti offerta.",
+"C": "La scelta della modalità di risposta al mercato è vincolata dal rapporto fra il tempo richiesto dalle attività di approvvigionamento, produzione e distribuzione e il tempo di consegna richiesto dai clienti."
+},
+"correct": "A"
+},
+{
+"topic": "F1 - Operations: dal sistema produttivo al sistema operativo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (servomezzi e impianti di servizio)",
+"options": {
+"A": "I servomezzi sono gli impianti di servizio alla produzione.",
+"B": "Gli impianti di servizio non svolgono attività di trasformazione.",
+"C": "Gli impianti di movimentazione interna dei materiali sono impianti di servizio.",
+"D": "La manutenzione deve assicurare il funzionamento degli impianti produttivi soltanto."
+},
+"correct": "D"
+}
+]

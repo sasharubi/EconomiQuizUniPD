@@ -1,0 +1,15 @@
+# Database generato (rigenerabile con: python import_questions.py)
+quiz.db
+
+# Log e cache
+*.log
+__pycache__/
+*.pyc
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# File sorgente personali eventualmente lasciati in data/
+data/*
+!data/.gitkeep

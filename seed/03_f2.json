@@ -1,0 +1,192 @@
+[
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (elasticità della domanda rispetto al prezzo)",
+"options": {
+"A": "L'elasticità della domanda rispetto al prezzo misura la sensibilità della domanda di un bene a variazioni del prezzo del bene stesso.",
+"B": "Se il prezzo di un bene a domanda anelastica aumenta del 10%, la domanda del bene varia di meno del 10%.",
+"C": "L'elasticità della domanda rispetto al prezzo è definita come il rapporto fra la variazione percentuale del prezzo e la variazione percentuale della domanda."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Con riferimento a un bene fornito da un monopolista, quale delle seguenti affermazioni è falsa?",
+"options": {
+"A": "Se la domanda è elastica, un incremento del prezzo del bene porta a una riduzione dei ricavi della vendita del bene.",
+"B": "Se la domanda è elastica, un decremento del prezzo del bene porta a un incremento dei ricavi della vendita del bene.",
+"C": "Se la domanda è anelastica, i ricavi della vendita del bene variano in senso opposto al prezzo del bene."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (elasticità incrociata, prima)",
+"options": {
+"A": "L'elasticità incrociata della domanda rispetto al prezzo esprime, in valore assoluto, la variazione percentuale della domanda del bene A per effetto di una certa variazione percentuale del prezzo del bene B.",
+"B": "Prodotti che appartengono alla stessa area strategica d'affari sono caratterizzati da valori dell'elasticità incrociata della domanda rispetto al prezzo nulli o bassi.",
+"C": "Prodotti che appartengono ad aree strategiche d'affari diverse sono caratterizzati da valori dell'elasticità incrociata della domanda rispetto al prezzo nulli o bassi."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (elasticità incrociata, seconda)",
+"options": {
+"A": "L'elasticità incrociata della domanda rispetto al prezzo esprime, in valore assoluto, la variazione percentuale della domanda del bene A per effetto di una certa variazione percentuale del prezzo del medesimo bene A.",
+"B": "Prodotti che appartengono ad aree strategiche d'affari diverse sono caratterizzati da valori dell'elasticità incrociata della domanda rispetto al prezzo nulli o bassi.",
+"C": "Prodotti che appartengono alla stessa area strategica d'affari sono caratterizzati da valori elevati dell'elasticità incrociata della domanda rispetto al prezzo."
+},
+"correct": "A"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (gamma e linea di prodotti)",
+"options": {
+"A": "Il numero di prodotti finiti che compongono una certa linea di prodotti prende il nome di profondità della linea.",
+"B": "Il numero di prodotti che compongono la gamma di prodotti di un'azienda prende il nome di ampiezza della gamma.",
+"C": "Il numero di prodotti che compongono la gamma di prodotti di un'azienda prende il nome di estensione della gamma.",
+"D": "A parità di estensione della gamma, al crescere dell'ampiezza della gamma diminuisce la profondità media delle linee di prodotto."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (redditività e attrattività ASA)",
+"options": {
+"A": "La redditività del capitale investito in una certa area strategica d'affari è un indicatore di efficacia.",
+"B": "Ceteris paribus, l'attrattività di una certa area strategica d'affari cresce al crescere della redditività del capitale investito in quell'area.",
+"C": "Ceteris paribus, l'attrattività di una certa area strategica d'affari cresce al crescere della stabilità della redditività del capitale investito in quell'area."
+},
+"correct": "A"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (potere contrattuale clienti e attrattività)",
+"options": {
+"A": "Il potere contrattuale dei clienti e il potere contrattuale dei fornitori sono alcuni dei fattori che influenzano l'attrattività di una certa area strategica d'affari.",
+"B": "Una certa area strategica d'affari è tanto più attrattiva quanto più alto è il potere contrattuale dei clienti in quell'area.",
+"C": "L'attrattività di una certa area strategica d'affari dipende dalla minaccia di prodotti sostitutivi."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (modello concorrenza allargata)",
+"options": {
+"A": "Il modello della concorrenza allargata è utilizzato per valutare l'attrattività di una certa area strategica d'affari.",
+"B": "Il potere contrattuale dei clienti e il potere contrattuale dei fornitori sono i soli fattori che influenzano l'attrattività di una certa area strategica d'affari.",
+"C": "Una certa area strategica d'affari è tanto più attrattiva quanto più bassa è l'intensità della concorrenza fra le imprese che operano in quell'area."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (barriere all'entrata e potere fornitori)",
+"options": {
+"A": "L'attrattività di una certa area strategica d'affari dipende dal livello delle barriere all'entrata di nuove imprese nell'area.",
+"B": "Una certa area strategica d'affari è tanto più attrattiva quanto più alto è il potere contrattuale dei fornitori in quell'area.",
+"C": "Il modello della concorrenza allargata è chiamato anche modello delle 5 forze."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (matrice tasso di sviluppo - quota di mercato)",
+"options": {
+"A": "La matrice tasso di sviluppo della domanda - quota di mercato è utilizzata per analizzare il bilanciamento del portafoglio di prodotti di un'azienda.",
+"B": "La matrice assume che al crescere del tasso di sviluppo della domanda di una certa linea di prodotti aumentino i fabbisogni finanziari della linea stessa.",
+"C": "La matrice tasso di sviluppo della domanda - quota di mercato è utilizzata per valutare l'attrattività di una certa area strategica d'affari.",
+"D": "La matrice assume che al crescere della quota di mercato di una certa linea di prodotti crescano le risorse finanziarie generate dalla linea stessa."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (strategia competitiva)",
+"options": {
+"A": "La strategia competitiva definisce come ottenere un vantaggio competitivo duraturo rispetto ai concorrenti.",
+"B": "Per vantaggio competitivo duraturo s'intende una redditività stabilmente superiore alla media dei concorrenti nel lungo periodo.",
+"C": "La strategia competitiva è sempre definita a livello di intera azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (strategie di base e differenziazione)",
+"options": {
+"A": "Le strategie funzionali dovrebbero essere coerenti con la strategia competitiva.",
+"B": "La focalizzazione è una delle tre strategie competitive di base.",
+"C": "Una strategia di differenziazione punta a creare un vantaggio competitivo duraturo attraverso costi più bassi dei concorrenti."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (differenziazione e focalizzazione)",
+"options": {
+"A": "Una strategia di differenziazione punta a creare un vantaggio competitivo duraturo offrendo qualcosa che sia percepito dai potenziali clienti come unico rispetto a quanto offerto dai concorrenti.",
+"B": "La leadership di costo è una delle tre strategie competitive di base.",
+"C": "In una strategia di focalizzazione, la fonte del vantaggio competitivo non può mai essere un livello dei costi inferiore ai concorrenti."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (concorrenza monopolistica)",
+"options": {
+"A": "Quando aziende concorrenti attuano strategie di differenziazione, si parla di concorrenza monopolistica.",
+"B": "Una strategia di differenziazione porta a una competizione sul prezzo.",
+"C": "Un'azienda che attua una strategia di differenziazione è price taker."
+},
+"correct": "A"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (leadership di costo)",
+"options": {
+"A": "Una strategia di leadership di costo è realizzata tramite economie di scala.",
+"B": "Una strategia di leadership di costo porta a praticare un prezzo più basso dei concorrenti.",
+"C": "Una strategia di leadership di costo consiste nell'avere un livello complessivo di costi più basso dei concorrenti."
+},
+"correct": "C"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (differenziazione)",
+"options": {
+"A": "Una strategia di differenziazione è realizzata tramite la personalizzazione del prodotto.",
+"B": "Una strategia di differenziazione permette di far pagare un price premium ai clienti.",
+"C": "La strategia di differenziazione è anche detta strategia di nicchia."
+},
+"correct": "B"
+},
+{
+"topic": "F2 - La funzione di direzione aziendale",
+"type": "mcq",
+"question": "La matrice tasso di sviluppo della domanda - quota di mercato è utile per definire:",
+"options": {
+"A": "la strategia competitiva",
+"B": "la strategia di marketing",
+"C": "la strategia di portafoglio",
+"D": "la strategia di business"
+},
+"correct": "C"
+}
+]

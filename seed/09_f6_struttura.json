@@ -1,0 +1,281 @@
+[
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni non è sicuramente vera? (compito e autorità)",
+"options": {
+"A": "Un compito è un insieme di operazioni manuali o mentali che dev'essere svolto necessariamente da una stessa persona.",
+"B": "La divisione verticale del lavoro separa i compiti direttivi da quelli esecutivi, collocando i primi a un livello più alto nella gerarchia.",
+"C": "Un capo ha autorità piena sui subordinati."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (autorità gerarchica e funzionale)",
+"options": {
+"A": "I capi dotati di autorità gerarchica possono prendere decisioni che riguardano solo la dimensione giuridico-disciplinare del rapporto di lavoro.",
+"B": "I capi dotati di autorità funzionale possono prendere decisioni solo sulle attività che il subordinato deve fare.",
+"C": "Il capo funzionale di un soggetto che lavora nella funzione commerciale è il responsabile dell'ufficio commerciale.",
+"D": "Un subordinato non può avere potere sul suo capo gerarchico."
+},
+"correct": "D"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (struttura verticale e piatta)",
+"options": {
+"A": "Una struttura organizzativa verticale è caratterizzata da valori relativamente bassi dell'ampiezza media di controllo.",
+"B": "Ceteris paribus, una struttura organizzativa piatta comporta minori costi del personale rispetto a una verticale.",
+"C": "Una struttura piatta offre più opportunità di avanzamenti di ruolo.",
+"D": "A parità di addetti al livello più basso della gerarchia, numero di livelli gerarchici e ampiezza media di controllo sono inversamente proporzionali."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (criteri di divisione orizzontale)",
+"options": {
+"A": "Il criterio di divisione orizzontale del lavoro deve essere lo stesso a tutti i livelli gerarchici.",
+"B": "L'area geografica in cui si lavora è un possibile criterio di divisione orizzontale del lavoro.",
+"C": "I criteri di divisione orizzontale del lavoro sono detti anche criteri di raggruppamento."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (arricchimento e allargamento della mansione)",
+"options": {
+"A": "Arricchire una mansione caratterizzata da un certo livello (possibilmente nullo) di autonomia significa includervi un ulteriore compito caratterizzato dallo stesso livello di autonomia.",
+"B": "Allargare una mansione caratterizzata da un certo livello (possibilmente nullo) di autonomia significa includervi un ulteriore compito caratterizzato da un livello superiore di autonomia.",
+"C": "Arricchire o allargare una mansione è una decisione di micro-struttura organizzativa."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (macro e micro struttura)",
+"options": {
+"A": "L'introduzione della figura del direttore operations come capo gerarchico dei direttori produzione e logistica è una decisione di micro-struttura organizzativa.",
+"B": "In un'azienda con struttura organizzativa per prodotto pura, centralizzare le funzioni di staff è una decisione di macro-struttura organizzativa.",
+"C": "In un'azienda con struttura organizzativa per prodotto pura, centralizzare le funzioni di staff produce una struttura organizzativa ibrida."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (struttura a matrice)",
+"options": {
+"A": "Una struttura organizzativa a matrice è un esempio di struttura organizzativa ibrida.",
+"B": "Una struttura organizzativa a matrice crea una gerarchia duale.",
+"C": "In una struttura organizzativa a matrice tutti i membri dell'organizzazione hanno due capi, uno gerarchico e uno funzionale, che si trovano allo stesso livello gerarchico."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (struttura funzionale e autorità)",
+"options": {
+"A": "La struttura organizzativa è il risultato delle decisioni, formalizzate in documenti, sulla divisione del lavoro all'interno dell'organizzazione.",
+"B": "In un'azienda diversificata, la struttura organizzativa funzionale favorisce l'efficienza evitando la duplicazione di ruoli manageriali.",
+"C": "In una struttura organizzativa funzionale i capi sono dotati solo di autorità funzionale."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (micro-struttura e struttura per prodotto)",
+"options": {
+"A": "Le decisioni di micro-struttura organizzativa riguardano il raggruppamento di compiti in mansioni/ruoli.",
+"B": "La struttura organizzativa per prodotto favorisce le sinergie, a livello di acquisti, produzione e vendita, fra aree strategiche d'affari diverse.",
+"C": "Il responsabile dell'Ufficio Vendite ha autorità gerarchica sui venditori che vi lavorano."
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (macro-struttura e sinergie)",
+"options": {
+"A": "Le decisioni di macro-struttura organizzativa riguardano il raggruppamento di mansioni/ruoli in unità organizzative via via più grandi.",
+"B": "In un'azienda diversificata, la struttura organizzativa funzionale favorisce le sinergie, a livello di acquisti, produzione e vendita, fra aree strategiche d'affari diverse.",
+"C": "In un'azienda diversificata, la struttura organizzativa per prodotto favorisce l'efficienza evitando la duplicazione di ruoli manageriali."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (attenzione del management e organigramma)",
+"options": {
+"A": "In un'azienda diversificata, una struttura organizzativa funzionale garantisce una maggior attenzione del management alle singole aree strategiche d'affari.",
+"B": "L'organigramma è una rappresentazione grafica semplificata della struttura organizzativa.",
+"C": "La struttura organizzativa per prodotto pura prevede la duplicazione di tutte le funzioni per ogni area strategica d'affari."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "La struttura organizzativa definisce:",
+"options": {
+"A": "lo stile di direzione",
+"B": "i meccanismi di coordinamento tra le funzioni",
+"C": "la divisione del lavoro all'interno dell'organizzazione",
+"D": "la distribuzione del potere all'interno dell'organizzazione"
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, la struttura organizzativa di tipo funzionale ha il vantaggio di:",
+"options": {
+"A": "evitare la duplicazione di ruoli manageriali.",
+"B": "garantire una maggior attenzione del management alle singole aree strategiche d'affari.",
+"C": "migliorare il coordinamento tra le persone che lavorano per una stessa area strategica d'affari nelle varie funzioni."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, la struttura organizzativa per prodotto ha il vantaggio di:",
+"options": {
+"A": "favorire le sinergie fra aree strategiche d'affari a livello di acquisti, produzione e vendita.",
+"B": "evitare la duplicazione di ruoli manageriali.",
+"C": "favorire la coerenza delle strategie funzionali con la strategia competitiva di ciascuna area strategica d'affari."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, quale svantaggio comporta una struttura organizzativa per prodotto rispetto a una di tipo funzionale?",
+"options": {
+"A": "costi del personale più alti",
+"B": "maggior carico decisionale per il vertice aziendale",
+"C": "maggiori resistenze, interne all'azienda, all'ingresso in una nuova area strategica d'affari"
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, quale vantaggio comporta una struttura organizzativa per prodotto rispetto a una di tipo funzionale?",
+"options": {
+"A": "costi del personale più bassi",
+"B": "più sinergie fra aree strategiche d'affari diverse",
+"C": "minori resistenze, interne all'azienda, all'ingresso in una nuova area strategica d'affari"
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, quale vantaggio comporta una struttura organizzativa funzionale rispetto a una per prodotto?",
+"options": {
+"A": "minor carico decisionale per il vertice aziendale",
+"B": "costi del personale più bassi",
+"C": "maggior attenzione del management alle singole aree strategiche d'affari"
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "In un'azienda diversificata, quale svantaggio comporta una struttura organizzativa funzionale rispetto a una per prodotto?",
+"options": {
+"A": "minori sinergie fra aree strategiche d'affari diverse",
+"B": "costi del personale più alti",
+"C": "maggiori resistenze, interne all'azienda, all'ingresso in una nuova area strategica d'affari"
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Con riferimento alla struttura organizzativa per prodotto, quale delle seguenti affermazioni è falsa?",
+"options": {
+"A": "Garantisce una maggior attenzione del management alle singole aree strategiche d'affari.",
+"B": "Favorisce la formazione di quadri direttivi con capacità gestionali globali.",
+"C": "Non genera duplicazione di risorse/attività."
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale fra le seguenti strutture organizzative favorisce la flessibilità attraverso la decentralizzazione delle decisioni relative alle diverse linee di prodotto offerte dall'azienda?",
+"options": {
+"A": "funzionale",
+"B": "per area geografica",
+"C": "per prodotto"
+},
+"correct": "C"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale fra le seguenti strutture organizzative favorisce l'efficienza evitando la duplicazione di ruoli manageriali?",
+"options": {
+"A": "per prodotto",
+"B": "funzionale",
+"C": "per area geografica"
+},
+"correct": "B"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Con riferimento a un organigramma, quale delle seguenti affermazioni è vera?",
+"options": {
+"A": "Le linee continue rappresentano i rapporti di autorità gerarchica.",
+"B": "Le linee tratteggiate rappresentano solo rapporti di autorità funzionale.",
+"C": "I rettangoli rappresentano solo unità organizzative.",
+"D": "L'organigramma rappresenta graficamente tutte le decisioni di macro e micro-struttura organizzativa."
+},
+"correct": "D"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (decisioni di progettazione organizzativa)",
+"options": {
+"A": "Le decisioni di progettazione organizzativa riguardano solo la divisione e il coordinamento del lavoro.",
+"B": "Le decisioni di progettazione organizzativa devono essere coerenti fra loro.",
+"C": "Le decisioni di progettazione organizzativa devono essere coerenti con la strategia aziendale."
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale struttura organizzativa è meno adatta a un'azienda diversificata?",
+"options": {
+"A": "struttura funzionale",
+"B": "struttura a matrice",
+"C": "struttura per prodotto"
+},
+"correct": "A"
+},
+{
+"topic": "F6 - Progettazione organizzativa: struttura organizzativa",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (struttura per progetto e ibrida)",
+"options": {
+"A": "La struttura per progetto è un caso particolare di struttura organizzativa ibrida.",
+"B": "La struttura organizzativa ibrida prevede sempre una gerarchia duale.",
+"C": "La struttura per progetto può essere debole o forte a seconda del tipo di autorità conferita al capo progetto."
+},
+"correct": "B"
+}
+]

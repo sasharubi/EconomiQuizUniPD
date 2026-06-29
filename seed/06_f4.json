@@ -1,0 +1,365 @@
+[
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (innovazione e diffusione)",
+"options": {
+"A": "L'innovazione è la prima applicazione di un'invenzione a fini economici.",
+"B": "La diffusione dell'innovazione è l'applicazione a fini economici di un'invenzione da parte di un numero crescente di imprese.",
+"C": "L'innovazione riguarda solo la tecnologia."
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (innovazione e prodotti/processi)",
+"options": {
+"A": "L'innovazione non riguarda solo i prodotti e i processi produttivi.",
+"B": "L'innovazione è l'applicazione a fini economici di un'invenzione da parte di un numero crescente di imprese.",
+"C": "L'innovazione che non riguarda la tecnologia è chiamata innovazione organizzativo-gestionale."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (prodotto nuovo per l'azienda ma non per il mercato)",
+"options": {
+"A": "Un prodotto nuovo per l'azienda ma non per il mercato è un esempio di innovazione.",
+"B": "Un prodotto nuovo per l'azienda ma non per il mercato è un esempio di diffusione dell'innovazione.",
+"C": "L'innovazione attiene al piano tecnico-scientifico."
+},
+"correct": "A"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (tecnologia e generazione di innovazione)",
+"options": {
+"A": "Un processo produttivo è una tecnologia.",
+"B": "Una tecnologia è un insieme di strumenti tecnici e conoscenze che consentono di ottenere un certo output/risultato a partire da certi input.",
+"C": "La generazione di innovazione all'interno di un'azienda è sempre demandata alla funzione ricerca e sviluppo.",
+"D": "Un prodotto è una tecnologia."
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (innovazione tecnologica e incrementale)",
+"options": {
+"A": "Il miglioramento (per la prima volta) di un processo produttivo esistente è un caso di innovazione tecnologica.",
+"B": "L'innovazione tecnologica può beneficiare dell'innovazione organizzativo-gestionale.",
+"C": "Il miglioramento (per la prima volta) di un prodotto esistente è un caso di innovazione incrementale.",
+"D": "Innovazione di prodotto e di processo sono sempre indipendenti l'una dall'altra."
+},
+"correct": "D"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (innovazione di processo e radicale)",
+"options": {
+"A": "L'innovazione di processo riguarda tutti i processi aziendali.",
+"B": "Il miglioramento (per la prima volta) di un prodotto esistente è un caso di innovazione tecnologica.",
+"C": "L'uso (per la prima volta) di un nuovo processo produttivo per la realizzazione di un prodotto esistente è un caso di innovazione radicale.",
+"D": "L'innovazione organizzativo-gestionale può beneficiare dell'innovazione tecnologica."
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "L'innovazione di prodotto, rispetto a quella di processo:",
+"options": {
+"A": "dà soprattutto vantaggi di costo.",
+"B": "dà soprattutto vantaggi di differenziazione.",
+"C": "dà gli stessi vantaggi."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "L'innovazione di processo, rispetto a quella di prodotto:",
+"options": {
+"A": "dà soprattutto vantaggi di costo.",
+"B": "dà soprattutto vantaggi di differenziazione.",
+"C": "dà gli stessi vantaggi."
+},
+"correct": "A"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "L'identificazione dei bisogni del mercato al fine di progettare un nuovo prodotto è un'attività di:",
+"options": {
+"A": "ricerca e sviluppo",
+"B": "marketing",
+"C": "produzione",
+"D": "vendita"
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "La ricerca di base mira a:",
+"options": {
+"A": "sviluppare nuove conoscenze scientifiche in qualsiasi campo senza alcuna aspettativa economica.",
+"B": "creare nuovi prodotti e/o processi produttivi.",
+"C": "sviluppare nuove conoscenze in ambiti rilevanti per l'impresa senza alcuna aspettativa economica.",
+"D": "sviluppare nuove conoscenze in ambiti rilevanti per l'impresa senza aspettative economiche nel breve periodo."
+},
+"correct": "A"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "La ricerca applicata mira a:",
+"options": {
+"A": "valutare se conoscenze scientifiche esistenti possono essere applicate per realizzare un nuovo prodotto.",
+"B": "ampliare le conoscenze scientifiche in ambiti rilevanti per l'impresa senza aspettative economiche nel breve periodo.",
+"C": "creare le condizioni per l'avvio della produzione e per il successo commerciale di un nuovo prodotto.",
+"D": "definire nei minimi dettagli il concetto di un nuovo prodotto."
+},
+"correct": "A"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (attività di sviluppo nuovo prodotto)",
+"options": {
+"A": "Le attività di sviluppo di un nuovo prodotto mirano a creare le condizioni per l'avvio della produzione di serie e per il successo commerciale del nuovo prodotto.",
+"B": "Le attività di sviluppo di un nuovo prodotto sono sempre alimentate da attività di ricerca svolte all'interno dell'azienda.",
+"C": "I fornitori sono una possibile fonte di idee di nuovi prodotti."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "La generazione di nuove conoscenze in ambiti rilevanti per l'impresa senza aspettative economiche di breve periodo è un'attività di:",
+"options": {
+"A": "marketing",
+"B": "sviluppo nuovo prodotto",
+"C": "ricerca di base",
+"D": "ricerca applicata"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "La dimostrazione che si può realizzare un nuovo prodotto applicando conoscenze scientifiche esistenti è un'attività di:",
+"options": {
+"A": "marketing",
+"B": "sviluppo nuovo prodotto",
+"C": "ricerca applicata",
+"D": "ricerca di base"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti fasi non fa parte del processo di sviluppo nuovo prodotto:",
+"options": {
+"A": "sviluppo del concetto",
+"B": "progettazione preliminare",
+"C": "industrializzazione",
+"D": "rilascio in produzione",
+"E": "riempimento del canale distributivo"
+},
+"correct": "E"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (concetto di prodotto)",
+"options": {
+"A": "Un concetto di prodotto è un'idea di nuovo prodotto.",
+"B": "Un concetto di prodotto può essere testato.",
+"C": "Lo sviluppo del concetto di un nuovo prodotto spetta solo al marketing."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "In quale delle seguenti fasi del processo di sviluppo nuovo prodotto gioca un ruolo importante il marketing?",
+"options": {
+"A": "Rilascio in produzione",
+"B": "Industrializzazione",
+"C": "Sviluppo del concetto",
+"D": "Progettazione di dettaglio"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (progettazione preliminare)",
+"options": {
+"A": "La progettazione preliminare è chiamata anche progettazione di sistema.",
+"B": "La progettazione preliminare definisce solo le caratteristiche tecniche del prodotto nel suo complesso.",
+"C": "Le specifiche generali definite dalla progettazione preliminare devono essere coerenti con il concetto di prodotto sviluppato in precedenza."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Nella fase di progettazione preliminare non si prendono decisioni su:",
+"options": {
+"A": "architettura del nuovo prodotto.",
+"B": "lay-out del nuovo prodotto.",
+"C": "styling del nuovo prodotto.",
+"D": "prezzo di vendita del nuovo prodotto."
+},
+"correct": "D"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Nella fase di progettazione di dettaglio:",
+"options": {
+"A": "si traduce un concetto di prodotto in specifiche generali di tipo tecnico ed economico.",
+"B": "si progettano e realizzano attrezzature e impianti di produzione del nuovo prodotto.",
+"C": "si ottimizza il processo produttivo del nuovo prodotto.",
+"D": "si produce una descrizione tecnica completa del prodotto in accordo con le specifiche generali date dalla progettazione di sistema."
+},
+"correct": "D"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "L'ingegnerizzazione di nuovi prodotti è un'attività di:",
+"options": {
+"A": "marketing",
+"B": "sviluppo nuovo prodotto",
+"C": "ricerca",
+"D": "gestione della qualità"
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "L'industrializzazione di nuovi prodotti è un'attività di:",
+"options": {
+"A": "marketing",
+"B": "produzione",
+"C": "sviluppo nuovo prodotto",
+"D": "logistica"
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Con industrializzazione si intende:",
+"options": {
+"A": "la traduzione del concetto di prodotto in specifiche generali di tipo tecnico ed economico.",
+"B": "la definizione del processo produttivo di un nuovo prodotto.",
+"C": "la traduzione dei bisogni dei clienti in un concetto di prodotto.",
+"D": "la produzione di un nuovo prodotto su scala industriale."
+},
+"correct": "B"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "In quale fase del processo di sviluppo nuovo prodotto si definiscono i tempi standard per la produzione del nuovo prodotto?",
+"options": {
+"A": "progettazione preliminare (o di sistema)",
+"B": "progettazione di dettaglio",
+"C": "industrializzazione",
+"D": "rilascio in produzione"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "La progettazione delle attrezzature per la produzione di un nuovo prodotto fa parte del processo di:",
+"options": {
+"A": "produzione",
+"B": "vendita",
+"C": "controllo di gestione",
+"D": "sviluppo nuovo prodotto"
+},
+"correct": "A"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (fine del processo di sviluppo nuovo prodotto)",
+"options": {
+"A": "Il processo di sviluppo nuovo prodotto termina con il lancio del nuovo prodotto sul mercato.",
+"B": "Il processo di sviluppo nuovo prodotto termina con la fase di rilascio in produzione.",
+"C": "L'ultima fase del processo di sviluppo nuovo prodotto è l'avvio della produzione in serie del prodotto.",
+"D": "Il processo di sviluppo nuovo prodotto non include attività di produzione."
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "In generale, le attività del processo di sviluppo nuovo prodotto sono caratterizzate da interdipendenza:",
+"options": {
+"A": "solo sequenziale e generica",
+"B": "solo generica",
+"C": "anche reciproca",
+"D": "nulla"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (team inter-funzionale e coordinamento)",
+"options": {
+"A": "Il ricorso a un team inter-funzionale riduce il rischio di dover rifare attività a monte nel processo di sviluppo nuovo prodotto.",
+"B": "Il ricorso a meccanismi di coordinamento concomitante riduce il rischio di dover rifare attività a monte nel processo di sviluppo nuovo prodotto.",
+"C": "Le attività del processo di sviluppo nuovo prodotto sono caratterizzate da un'interdipendenza puramente sequenziale."
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Il processo di sviluppo nuovo prodotto sicuramente non produce:",
+"options": {
+"A": "idee di nuovi prodotti",
+"B": "distinte base",
+"C": "cicli di produzione",
+"D": "documentazione tecnica a supporto delle attività di vendita"
+},
+"correct": "D"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Il processo di sviluppo nuovo prodotto dovrebbe coinvolgere almeno le seguenti funzioni:",
+"options": {
+"A": "ricerca e sviluppo",
+"B": "ricerca e sviluppo e marketing",
+"C": "ricerca e sviluppo, marketing e operations"
+},
+"correct": "C"
+},
+{
+"topic": "F4 - La funzione ricerca & sviluppo",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (ricerca, sviluppo, ingegnerizzazione)",
+"options": {
+"A": "Un'azienda che fa attività di ricerca applicata fa anche attività di ricerca di base.",
+"B": "Un'azienda che fa attività di sviluppo nuovo prodotto fa anche attività di ricerca.",
+"C": "Un'azienda che fa attività di sviluppo nuovo prodotto fa sempre attività di ingegnerizzazione di prodotto.",
+"D": "In un'azienda che produce su disegno del cliente, le attività di sviluppo nuovo prodotto si limitano al più all'industrializzazione e al rilascio in produzione."
+},
+"correct": "D"
+}
+]

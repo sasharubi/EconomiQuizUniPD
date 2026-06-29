@@ -1,0 +1,278 @@
+[
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? Il costo di acquisto di un fattore produttivo e il costo derivante dal suo utilizzo coincidono:",
+"options": {
+"A": "quando il fattore produttivo non è immagazzinabile.",
+"B": "quando il fattore produttivo è tenuto a scorta e il valore della scorta all'inizio del periodo è uguale al valore della scorta alla fine del periodo.",
+"C": "quando il fattore produttivo è tenuto a scorta e il valore della scorta all'inizio del periodo è diverso dal valore della scorta alla fine del periodo."
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? Il costo di acquisto di un fattore produttivo e il costo derivante dal suo utilizzo coincidono:",
+"options": {
+"A": "quando il prezzo di acquisto non muta nel corso del periodo.",
+"B": "quando il fattore produttivo è tenuto a scorta e il valore della scorta all'inizio del periodo è uguale al valore della scorta alla fine del periodo.",
+"C": "quando il fattore produttivo è tenuto a scorta e il valore della scorta all'inizio del periodo è diverso dal valore della scorta alla fine del periodo."
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? Il costo di acquisto di un fattore produttivo e il costo derivante dal suo utilizzo non coincidono:",
+"options": {
+"A": "quando il prezzo di acquisto muta nel corso del periodo.",
+"B": "quando il fattore produttivo non è immagazzinabile.",
+"C": "quando il fattore produttivo è tenuto a scorta e il valore della scorta all'inizio del periodo è diverso dal valore della scorta alla fine del periodo."
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (beni strumentali)",
+"options": {
+"A": "Un materiale ausiliario di produzione è un bene strumentale.",
+"B": "Un macchinario è un bene strumentale.",
+"C": "Un bene strumentale è un fattore produttivo a utilizzo ripetuto.",
+"D": "Una licenza software è un bene strumentale."
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (criteri FIFO, LIFO, costo medio ponderato)",
+"options": {
+"A": "Con il criterio FIFO si assume che i materiali siano consumati nel loro ordine di arrivo a magazzino.",
+"B": "Con il criterio del costo medio ponderato si assume che i materiali siano consumati senza un ordine preciso.",
+"C": "Con il criterio LIFO si assume che i materiali siano consumati nel loro ordine di arrivo a magazzino.",
+"D": "Il costo medio ponderato può essere calcolato per movimento o per periodo."
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/10. 01/01/11 acquisto 100 pz a 10; 05/01/11 prelievo 80; 09/01/11 acquisto 150 pz a 8; 30/01/11 prelievo 160. Costo della materia prima consumata a gennaio col criterio LIFO?",
+"options": {
+"A": "2.100 euro",
+"B": "2.120 euro",
+"C": "2.118 euro"
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 100 pz a 10; 05/01/15 prelievo 80; 09/01/15 acquisto 150 pz a 11; 30/01/15 prelievo 160. Valore dei consumi col criterio LIFO?",
+"options": {
+"A": "2.550 euro",
+"B": "2.540 euro",
+"C": "2.541 euro"
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 1.000 pz a 10; 10/01/15 prelievo 700; 15/01/15 acquisto 2.000 pz a 9; 30/01/15 prelievo 900. Valore dei consumi col criterio LIFO?",
+"options": {
+"A": "15.217 euro",
+"B": "15.100 euro",
+"C": "15.400 euro"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 100 pz a 10; 05/01/15 prelievo 80; 09/01/15 acquisto 150 pz a 11; 30/01/15 prelievo 160. Valore dei consumi col criterio FIFO?",
+"options": {
+"A": "2.550 euro",
+"B": "2.540 euro",
+"C": "2.541 euro"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 100 pz a 10; 05/01/15 prelievo 80; 09/01/15 acquisto 150 pz a 11; 30/01/15 prelievo 160. Valore dei consumi col criterio del costo medio ponderato (per movimento)?",
+"options": {
+"A": "2.550 euro",
+"B": "2.540 euro",
+"C": "2.541 euro"
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 1.000 pz a 10; 10/01/15 prelievo 700; 15/01/15 acquisto 2.000 pz a 9; 30/01/15 prelievo 900. Valore dei consumi col criterio FIFO?",
+"options": {
+"A": "15.217 euro",
+"B": "15.100 euro",
+"C": "15.400 euro"
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Magazzino vuoto al 31/12/14. 01/01/15 acquisto 1.000 pz a 10; 10/01/15 prelievo 700; 15/01/15 acquisto 2.000 pz a 9; 30/01/15 prelievo 900. Valore dei consumi col criterio del costo medio ponderato (per movimento)?",
+"options": {
+"A": "15.217 euro",
+"B": "15.100 euro",
+"C": "15.400 euro"
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è sicuramente vera? (ammortamento)",
+"options": {
+"A": "L'ammortamento riguarda qualsiasi bene strumentale utilizzato da un'azienda.",
+"B": "L'ammortamento riguarda qualsiasi bene strumentale di proprietà di un'azienda.",
+"C": "L'ammortamento riguarda qualsiasi bene strumentale di proprietà di un'azienda e che abbia una vita utile limitata nel tempo.",
+"D": "La vita utile di un bene strumentale è sempre superiore a un anno."
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (quota di ammortamento)",
+"options": {
+"A": "La quota di ammortamento è la perdita di valore del bene strumentale in un determinato periodo all'interno della sua vita utile.",
+"B": "La quota di ammortamento annua è sempre la stessa.",
+"C": "L'ammortamento è un procedimento contabile.",
+"D": "Il valore da ammortizzare è dato dalla differenza fra il valore originario del bene strumentale e il suo eventuale valore residuo a fine vita utile."
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 25.000, utilizzo previsto 10.000 ore in 4 anni, valore di vendita finale 1.000. Ammortamento proporzionale al tempo di funzionamento: qual è il valore residuo contabile alla fine del primo anno, in cui è stata utilizzata 2.000 ore?",
+"options": {
+"A": "19.000 euro",
+"B": "20.200 euro",
+"C": "20.000 euro"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 24.000, utilizzo previsto 4 anni, ricavo finale 2.000. Ammortamento proporzionale al tempo trascorso: quanto vale la quota annua (QA) e il valore residuo contabile (VRC) dopo 4 anni?",
+"options": {
+"A": "QA=6.000, VRC=0",
+"B": "QA=5.500, VRC=0",
+"C": "QA=5.500, VRC=2.000",
+"D": "QA=6.000, VRC=2.000"
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 26.000, utilizzo previsto 4 anni, ricavo finale 2.000. Ammortamento proporzionale al tempo trascorso: quanto vale la quota annua (QA) e il valore residuo contabile (VRC) dopo 4 anni?",
+"options": {
+"A": "QA=6.000, VRC=0",
+"B": "QA=6.000, VRC=2.000",
+"C": "QA=6.500, VRC=0",
+"D": "QA=6.500, VRC=2.000"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 36.000, utilizzo previsto 10.000 ore in 4 anni, vendita finale 2.000. Ammortamento proporzionale al tempo di funzionamento: quota del primo anno (QA1, 3.000 ore) e valore residuo contabile (VRC) a fine secondo anno (2.500 ore)?",
+"options": {
+"A": "QA1=8.500, VRC=19.000",
+"B": "QA1=10.200, VRC=17.300",
+"C": "QA1=10.800, VRC=16.200",
+"D": "QA1=10.200, VRC=25.800"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 30.000, utilizzo previsto 5 anni, ricavo finale 2.000. Ammortamento proporzionale al tempo trascorso: quota annua (QA) e valore residuo contabile (VRC) dopo 5 anni?",
+"options": {
+"A": "QA=5.600, VRC=2.000",
+"B": "QA=5.600, VRC=0",
+"C": "QA=6.000, VRC=0",
+"D": "QA=6.000, VRC=2.000"
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura costata 36.000, utilizzo previsto 4 anni, ricavo finale 2.000. Ammortamento proporzionale al tempo trascorso: quota annua (QA) e valore residuo contabile (VRC) dopo 4 anni?",
+"options": {
+"A": "QA=9.000, VRC=0",
+"B": "QA=8.500, VRC=2.000",
+"C": "QA=8.500, VRC=0",
+"D": "QA=9.000, VRC=2.000"
+},
+"correct": "B"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Attrezzatura acquistata a 48.000, utilizzo previsto 12.000 ore in 4 anni, valore residuo a fine vita 600. Ammortamento proporzionale al tempo di funzionamento: quota del secondo anno, in cui è stata utilizzata 5.000 ore?",
+"options": {
+"A": "11.850 euro",
+"B": "12.000 euro",
+"C": "19.750 euro"
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Macchinario acquistato a 110, utilizzo previsto 10 anni, ricavo finale stimato 10. Ammortamento proporzionale al tempo trascorso: quota annua di ammortamento?",
+"options": {
+"A": "11",
+"B": "12",
+"C": "10",
+"D": "5"
+},
+"correct": "C"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Macchinario acquistato a 120, utilizzo previsto 10 anni, ricavo finale stimato 10. Ammortamento proporzionale al tempo trascorso: quota annua di ammortamento?",
+"options": {
+"A": "11",
+"B": "12",
+"C": "10",
+"D": "5"
+},
+"correct": "A"
+},
+{
+"topic": "C3 - Rilevazione dei costi",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (definizione di bene strumentale)",
+"options": {
+"A": "Un bene strumentale è sempre di proprietà dell'azienda che lo utilizza.",
+"B": "Un bene strumentale è un qualsiasi bene utilizzato per la realizzazione di altri beni.",
+"C": "Un bene strumentale è un bene tangibile a utilizzo ripetuto.",
+"D": "Un bene strumentale è un qualsiasi bene a utilizzo ripetuto."
+},
+"correct": "D"
+}
+]

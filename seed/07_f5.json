@@ -1,0 +1,472 @@
+[
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (debiti, capitale, perdite)",
+"options": {
+"A": "Tutti i debiti dell'azienda verso terzi sono tutelati dalla Legge.",
+"B": "Nel definire il rapporto fra capitale di debito e capitale di rischio giocano un ruolo solo considerazioni di natura finanziaria.",
+"C": "Le perdite d'esercizio riducono l'ammontare del denaro restituito ai proprietari in caso di liquidazione dell'azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (fonti di finanziamento interne/esterne)",
+"options": {
+"A": "Le fonti interne di finanziamento sono dette anche autofinanziamento.",
+"B": "Il capitale sociale iniziale è una fonte di finanziamento interna.",
+"C": "L'aumento di capitale tramite quotazione in Borsa è una fonte di finanziamento esterna."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale fra le seguenti fonti di finanziamento non rientra fra le fonti esterne, dette anche capitale di debito?",
+"options": {
+"A": "Mutui",
+"B": "Aumenti di capitale",
+"C": "Acconti da parte di clienti",
+"D": "Leasing operativo"
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale fra le seguenti fonti di finanziamento rientra fra le fonti esterne, dette anche capitale di debito?",
+"options": {
+"A": "Capitale iniziale",
+"B": "Trattamento di fine rapporto (TFR) dei lavoratori dipendenti (ove possibile)",
+"C": "Aumenti di capitale",
+"D": "Utili non distribuiti"
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale fra le seguenti fonti di finanziamento rientra fra le fonti interne, dette anche capitale di rischio?",
+"options": {
+"A": "Trattamento di fine rapporto (TFR) dei lavoratori dipendenti (ove possibile)",
+"B": "Emissione di obbligazioni (ove possibile)",
+"C": "Aumenti di capitale",
+"D": "Leasing operativo"
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale fra le seguenti fonti di finanziamento non rientra fra le fonti interne, dette anche capitale di rischio?",
+"options": {
+"A": "Utili non distribuiti",
+"B": "Capitale iniziale",
+"C": "Aumenti di capitale",
+"D": "Trattamento di fine rapporto (TFR) dei lavoratori dipendenti (ove possibile)"
+},
+"correct": "D"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (dilazioni di pagamento e fabbisogni finanziari)",
+"options": {
+"A": "All'allungarsi delle dilazioni di pagamento concesse ai clienti aumentano i fabbisogni finanziari dell'azienda.",
+"B": "All'allungarsi delle dilazioni di pagamento concesse dai fornitori aumentano i fabbisogni finanziari dell'azienda.",
+"C": "All'allungarsi delle dilazioni di pagamento concesse dai fornitori diminuiscono i fabbisogni finanziari dell'azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (prestiti obbligazionari e mutui)",
+"options": {
+"A": "I prestiti obbligazionari sono rimborsati alla scadenza del prestito.",
+"B": "Gli interessi sui prestiti obbligazionari sono pagati alla scadenza del prestito.",
+"C": "I mutui sono rimborsati a rate.",
+"D": "Mutui e prestiti obbligazionari hanno durata medio-lunga."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (leasing finanziario e operativo)",
+"options": {
+"A": "Nel leasing finanziario il locatario prende a prestito denaro da un intermediario finanziario.",
+"B": "Nel leasing operativo il soggetto finanziatore è l'azienda produttrice del bene oggetto del leasing.",
+"C": "Nel leasing finanziario il soggetto finanziatore è un intermediario finanziario."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (linea di credito)",
+"options": {
+"A": "Una linea di credito è una forma di finanziamento bancario a breve termine.",
+"B": "Una linea di credito prevede che il tasso d'interesse sia rinegoziato ogni volta che vi si attinge.",
+"C": "Una linea di credito prevede un limite massimo allo scoperto di conto corrente."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Qual è il nome della seguente operazione: l'azienda vende la merce al cliente, la banca paga l'azienda e il cliente rimborsa successivamente la banca?",
+"options": {
+"A": "Factoring",
+"B": "Leasing",
+"C": "Anticipo o sconto di fatture verso clienti",
+"D": "Anticipo da clienti"
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (trattamento di fine rapporto - TFR)",
+"options": {
+"A": "Il trattamento di fine rapporto (TFR) viene accantonato su base mensile.",
+"B": "Il trattamento di fine rapporto (TFR) viene corrisposto al dipendente alla cessazione del rapporto di lavoro.",
+"C": "Oggi il trattamento di fine rapporto (TFR) è una possibile fonte di finanziamento solo per le aziende con più di 50 dipendenti, a patto che il dipendente opti per lasciare il TFR in azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Gestire la tesoreria è un'attività tipica della funzione:",
+"options": {
+"A": "organizzazione",
+"B": "amministrazione",
+"C": "finanza",
+"D": "controllo di gestione"
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "La gestione dei rapporti con le banche è un'attività tipica della funzione:",
+"options": {
+"A": "amministrazione",
+"B": "acquisti",
+"C": "controllo di gestione",
+"D": "finanza"
+},
+"correct": "D"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti (sotto)funzioni non è generalmente coinvolta nella definizione delle politiche di credito alla clientela:",
+"options": {
+"A": "commerciale",
+"B": "amministrazione",
+"C": "finanza"
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti (sotto)funzioni non è generalmente coinvolta nella definizione delle condizioni di pagamento ai fornitori:",
+"options": {
+"A": "acquisti",
+"B": "amministrazione",
+"C": "finanza"
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (ruolo della funzione finanza)",
+"options": {
+"A": "La funzione finanza supporta la direzione aziendale nelle scelte su come coprire i fabbisogni finanziari dell'azienda.",
+"B": "La funzione finanza determina il reddito imponibile e l'imposta sul reddito d'esercizio.",
+"C": "La funzione finanza definisce autonomamente le dilazioni di pagamento ai fornitori."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Se doveste finanziare la costruzione di un nuovo stabilimento, non ricorrereste a:",
+"options": {
+"A": "scoperto su conto corrente",
+"B": "mutuo",
+"C": "aumento di capitale",
+"D": "prestito obbligazionario (ove possibile)"
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (contabilità generale)",
+"options": {
+"A": "La funzione amministrazione tiene la contabilità generale dell'azienda.",
+"B": "La contabilità generale registra tutti i costi dell'azienda.",
+"C": "La contabilità generale registra le conseguenze patrimoniali delle transazioni dell'impresa con tutti i soggetti terzi.",
+"D": "La contabilità generale registra le conseguenze finanziarie delle transazioni dell'impresa con tutti i soggetti terzi."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (bilancio civilistico)",
+"options": {
+"A": "Il bilancio civilistico sintetizza le conseguenze economiche, patrimoniali e finanziarie di tutte le transazioni dell'impresa con soggetti terzi nel corso dell'esercizio che si è chiuso.",
+"B": "Il bilancio civilistico è pubblico.",
+"C": "Il bilancio civilistico serve per determinare l'imposta sul reddito dell'esercizio che si è chiuso."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "La tenuta della contabilità generale è un'attività della funzione:",
+"options": {
+"A": "organizzazione",
+"B": "controllo di gestione",
+"C": "amministrazione",
+"D": "finanza"
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (processo di controllo di gestione)",
+"options": {
+"A": "Il processo di controllo di gestione prevede che si definiscano dei programmi con un orizzonte annuale.",
+"B": "Il processo di controllo di gestione comprende una fase di programmazione e una di controllo consuntivo.",
+"C": "Il processo di controllo di gestione ha l'obiettivo di influenzare il comportamento dei membri dell'organizzazione al fine di realizzarne la strategia."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Con riferimento al processo di controllo di gestione, quale delle seguenti affermazioni è falsa?",
+"options": {
+"A": "Il monitoraggio degli obbiettivi raggiunti va fatto periodicamente su base infra-annuale.",
+"B": "Gli obiettivi definiti in fase di programmazione devono essere coerenti fra loro e con la strategia aziendale.",
+"C": "Gli obiettivi definiti in fase di programmazione possono essere di natura qualitativa."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? (budgeting e controllo concomitante)",
+"options": {
+"A": "Le macro-attività di budgeting e di controllo concomitante sono interdipendenti in maniera solo sequenziale e generica.",
+"B": "Le macro-attività di budgeting e di controllo concomitante sono caratterizzate da interdipendenza di tipo reciproco.",
+"C": "La direzione aziendale è l'unico cliente del processo di controllo di gestione.",
+"D": "I report periodici sull'andamento della gestione sono l'unico output del processo di controllo di gestione."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (finanza, amministrazione, controllo di gestione)",
+"options": {
+"A": "La funzione finanza reperisce i capitali di cui l'azienda abbisogna.",
+"B": "La funzione amministrazione redige il bilancio consuntivo d'esercizio.",
+"C": "La funzione controllo di gestione realizza autonomamente il processo di controllo di gestione."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (contabilità analitica)",
+"options": {
+"A": "La contabilità analitica è a volte chiamata contabilità industriale o direzionale.",
+"B": "La contabilità analitica ha come unità di analisi l'azienda nel suo complesso.",
+"C": "La contabilità analitica disaggrega ricavi e costi dei diversi prodotti."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "La tenuta della contabilità analitica è un'attività tipica della funzione:",
+"options": {
+"A": "finanza",
+"B": "controllo di gestione",
+"C": "amministrazione",
+"D": "organizzazione"
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Il responsabile del controllo di gestione (controller):",
+"options": {
+"A": "analizza l'andamento della gestione e mette in atto misure correttive.",
+"B": "è il responsabile dell'andamento della gestione.",
+"C": "progetta e produce i report periodici sull'andamento della gestione."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (processo aziendale, prima)",
+"options": {
+"A": "Un processo aziendale utilizza ben precise risorse, spesso di funzioni diverse.",
+"B": "Il processo di controllo di gestione è un processo di supporto.",
+"C": "Il processo di trasformazione è sempre un processo primario."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è vera? (processo aziendale, output)",
+"options": {
+"A": "Un processo aziendale è un insieme di attività che concorrono a produrre un ben preciso output.",
+"B": "L'output di un processo aziendale è sempre destinato a un cliente esterno.",
+"C": "Il processo di sviluppo nuovo prodotto è sempre un processo di supporto."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (processo aziendale, cliente interno)",
+"options": {
+"A": "Un processo aziendale utilizza ben precise risorse, spesso di funzioni diverse.",
+"B": "Un processo aziendale è un insieme di attività che concorrono a produrre un ben preciso output.",
+"C": "L'output di un processo aziendale è sempre destinato a un cliente interno."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è falsa? (processo aziendale primario)",
+"options": {
+"A": "Un processo aziendale è un insieme di attività altamente interdipendenti.",
+"B": "Un processo aziendale produce un ben preciso output a partire da ben precisi input.",
+"C": "Un processo aziendale di tipo primario produce un output destinato a un cliente interno all'azienda."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quali delle seguenti affermazioni è vera? (processo aziendale, input e risorse)",
+"options": {
+"A": "Un processo aziendale è un insieme di attività interdipendenti in maniera almeno sequenziale.",
+"B": "Gli input di un processo aziendale sono le risorse utilizzate dal processo stesso.",
+"C": "Un processo aziendale utilizza sempre risorse di funzioni diverse."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? La funzione finanza:",
+"options": {
+"A": "gestisce i rapporti con le banche.",
+"B": "concorre a definire le politiche di credito alla clientela.",
+"C": "supporta la direzione nella valutazione economico-finanziaria solo degli investimenti per aumentare la capacità produttiva."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è vera? La funzione finanza:",
+"options": {
+"A": "decide come coprire i fabbisogni finanziari dell'impresa.",
+"B": "determina l'imposta sul reddito d'esercizio.",
+"C": "supporta la direzione aziendale nella valutazione economico-finanziaria degli investimenti."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti attività non è tipica della funzione controllo di gestione?",
+"options": {
+"A": "Tenere la contabilità analitica.",
+"B": "Effettuare l'analisi degli scostamenti rispetto al budget.",
+"C": "Valutare il personale.",
+"D": "Determinare il costo pieno dei prodotti."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti attività non è tipica della funzione organizzazione e risorse umane?",
+"options": {
+"A": "Programmare, ricercare e selezionare il personale.",
+"B": "Effettuare l'analisi degli scostamenti rispetto al budget.",
+"C": "Supportare la progettazione organizzativa.",
+"D": "Gestire il rapporto contrattuale di lavoro."
+},
+"correct": "B"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (sistema informativo aziendale)",
+"options": {
+"A": "Il sistema informativo aziendale è composto dall'hardware e dal software che l'impresa utilizza per inserire, archiviare, trasmettere e trattare dati e informazioni.",
+"B": "Il sistema informativo aziendale può offrire supporto ad attività esecutive.",
+"C": "Il sistema informativo aziendale include procedure e persone.",
+"D": "Il sistema informativo aziendale può offrire supporto ad attività direttive."
+},
+"correct": "A"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti attività non è tipica della funzione sistemi informativi?",
+"options": {
+"A": "Formare e supportare gli utenti del sistema informativo aziendale.",
+"B": "Tutelare la sicurezza e l'integrità dei dati in archivio.",
+"C": "Redigere l'organigramma aziendale.",
+"D": "Valutare le soluzioni hardware disponibili sul mercato."
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "La promozione del miglioramento continuo delle prestazioni è un'attività tipica della funzione:",
+"options": {
+"A": "controllo di gestione.",
+"B": "marketing",
+"C": "qualità",
+"D": "ricerca"
+},
+"correct": "C"
+},
+{
+"topic": "F5 - Amministrazione, finanza e controllo di gestione",
+"type": "mcq",
+"question": "Quale delle seguenti affermazioni è falsa? (funzione qualità)",
+"options": {
+"A": "La qualità va intesa come conformità all'uso.",
+"B": "La qualità riguarda solo la funzione operations.",
+"C": "La funzione qualità si occupa della rilevazione delle non conformità.",
+"D": "La funzione qualità è una funzione di staff."
+},
+"correct": "B"
+}
+]
